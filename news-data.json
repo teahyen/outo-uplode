@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-11-29T23:27:48.029562",
+  "last_updated": "2026-11-30T04:57:57.955151",
   "news_count": 25,
   "news": [
+    {
+      "source": "techcrunch",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "published": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "keywords": [
+        "AI",
+        "Startup",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-11-30T04:57:57.055973"
+    },
     {
       "source": "techcrunch",
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -13,7 +27,7 @@
         "AR"
       ],
       "category": "Startup",
-      "crawled_at": "2026-11-29T23:27:45.881718"
+      "crawled_at": "2026-11-30T04:57:57.056020"
     },
     {
       "source": "techcrunch",
@@ -25,7 +39,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-11-29T23:27:45.881757"
+      "crawled_at": "2026-11-30T04:57:57.056052"
     },
     {
       "source": "techcrunch",
@@ -38,7 +52,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-11-29T23:27:45.881781"
+      "crawled_at": "2026-11-30T04:57:57.056074"
     },
     {
       "source": "techcrunch",
@@ -51,19 +65,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-11-29T23:27:45.881803"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Trump-backed crypto token takes another dive",
-      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
-      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-      "published": "Sun, 29 Nov 2026 18:38:49 +0000",
-      "keywords": [
-        "Crypto"
-      ],
-      "category": "Blockchain",
-      "crawled_at": "2026-11-29T23:27:45.881825"
+      "crawled_at": "2026-11-30T04:57:57.056096"
     },
     {
       "source": "theverge",
@@ -76,7 +78,7 @@
         "AR"
       ],
       "category": "Security",
-      "crawled_at": "2026-11-29T23:27:46.297970"
+      "crawled_at": "2026-11-30T04:57:57.351992"
     },
     {
       "source": "theverge",
@@ -88,7 +90,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-11-29T23:27:46.298017"
+      "crawled_at": "2026-11-30T04:57:57.352040"
     },
     {
       "source": "theverge",
@@ -101,7 +103,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:46.298070"
+      "crawled_at": "2026-11-30T04:57:57.352093"
     },
     {
       "source": "theverge",
@@ -113,7 +115,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:46.298118"
+      "crawled_at": "2026-11-30T04:57:57.352142"
     },
     {
       "source": "theverge",
@@ -126,73 +128,70 @@
         "REST"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-11-29T23:27:46.298152"
+      "crawled_at": "2026-11-30T04:57:57.352177"
     },
     {
       "source": "hackernews",
-      "title": "Banned from Google?",
-      "summary": "Article URL: https://bannedfromgoogle.com/\nComments URL: https://news.ycombinator.com/item?id=50693315\nPoints: 7\n# Comments: 1",
-      "link": "https://bannedfromgoogle.com/",
-      "published": "Sun, 29 Nov 2026 23:02:27 +0000",
+      "title": "Sudoku's Hidden Rule",
+      "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/\nComments URL: https://news.ycombinator.com/item?id=50695539\nPoints: 25\n# Comments: 3",
+      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "published": "Mon, 30 Nov 2026 03:49:48 +0000",
       "keywords": [
-        "Go",
-        "Google",
+        "Java",
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:47.744161"
+      "crawled_at": "2026-11-30T04:57:57.708255"
     },
     {
       "source": "hackernews",
-      "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
-      "summary": "Article URL: https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops\nComments URL: https://news.ycombinator.com/item?id=50692780\nPoints: 45\n# Comments: 7",
-      "link": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
-      "published": "Sun, 29 Nov 2026 22:06:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-11-29T23:27:47.744204"
-    },
-    {
-      "source": "hackernews",
-      "title": "The End of Robot Learning and the Last Research Agenda",
-      "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html\nComments URL: https://news.ycombinator.com/item?id=50692592\nPoints: 16\n# Comments: 8",
-      "link": "https://vedder.io/misc/end_of_robot_learning.html",
-      "published": "Sun, 29 Nov 2026 21:48:10 +0000",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech\nComments URL: https://news.ycombinator.com/item?id=50694650\nPoints: 29\n# Comments: 3",
+      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "published": "Mon, 30 Nov 2026 01:40:11 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:47.744238"
+      "crawled_at": "2026-11-30T04:57:57.708299"
     },
     {
       "source": "hackernews",
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\nComments URL: https://news.ycombinator.com/item?id=50692564\nPoints: 164\n# Comments: 70",
-      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "published": "Sun, 29 Nov 2026 21:46:02 +0000",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "summary": "Article URL: https://arxiv.org/abs/2611.33896\nComments URL: https://news.ycombinator.com/item?id=50694426\nPoints: 59\n# Comments: 9",
+      "link": "https://arxiv.org/abs/2611.33896",
+      "published": "Mon, 30 Nov 2026 01:08:47 +0000",
       "keywords": [
-        "Anthropic",
-        "Crypto",
-        "Git",
-        "GitHub",
+        "AI",
         "AR"
       ],
-      "category": "Blockchain",
-      "crawled_at": "2026-11-29T23:27:47.744272"
+      "category": "AI/ML",
+      "crawled_at": "2026-11-30T04:57:57.708327"
     },
     {
       "source": "hackernews",
-      "title": "How the US Economy Works – an interactive map",
-      "summary": "Article URL: https://economy.fogpier.com/\nComments URL: https://news.ycombinator.com/item?id=50691676\nPoints: 102\n# Comments: 36",
-      "link": "https://economy.fogpier.com/",
-      "published": "Sun, 29 Nov 2026 20:16:21 +0000",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\nComments URL: https://news.ycombinator.com/item?id=50694304\nPoints: 100\n# Comments: 50",
+      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "published": "Mon, 30 Nov 2026 00:53:27 +0000",
+      "keywords": [
+        "AR",
+        "Gaming"
+      ],
+      "category": "Hardware",
+      "crawled_at": "2026-11-30T04:57:57.708364"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies\nComments URL: https://news.ycombinator.com/item?id=50693701\nPoints: 48\n# Comments: 16",
+      "link": "https://health.clevelandclinic.org/ozempic-babies",
+      "published": "Sun, 29 Nov 2026 23:42:42 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:47.744312"
+      "crawled_at": "2026-11-30T04:57:57.708398"
     },
     {
       "source": "arstechnica",
@@ -204,7 +203,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:47.882404"
+      "crawled_at": "2026-11-30T04:57:57.803533"
     },
     {
       "source": "arstechnica",
@@ -216,7 +215,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:47.882437"
+      "crawled_at": "2026-11-30T04:57:57.803569"
     },
     {
       "source": "arstechnica",
@@ -229,7 +228,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:47.882463"
+      "crawled_at": "2026-11-30T04:57:57.803596"
     },
     {
       "source": "arstechnica",
@@ -239,7 +238,7 @@
       "published": "Fri, 27 Nov 2026 12:05:01 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:47.882490"
+      "crawled_at": "2026-11-30T04:57:57.803624"
     },
     {
       "source": "arstechnica",
@@ -251,7 +250,46 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:47.882526"
+      "crawled_at": "2026-11-30T04:57:57.803662"
+    },
+    {
+      "source": "wired",
+      "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale for Cyber Monday, including great discounts on the MacBook Air and MacBook Neo.",
+      "link": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/",
+      "published": "Mon, 30 Nov 2026 02:13:05 +0000",
+      "keywords": [
+        "AI",
+        "Apple",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-11-30T04:57:57.954735"
+    },
+    {
+      "source": "wired",
+      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "summary": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday.",
+      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
+      "published": "Mon, 30 Nov 2026 00:58:10 +0000",
+      "keywords": [
+        "AI",
+        "Apple"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-11-30T04:57:57.954782"
+    },
+    {
+      "source": "wired",
+      "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
+      "summary": "It's not too late to shop the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+      "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+      "published": "Mon, 30 Nov 2026 00:17:24 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-11-30T04:57:57.954821"
     },
     {
       "source": "wired",
@@ -264,19 +302,7 @@
         "AR"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-11-29T23:27:48.029343"
-    },
-    {
-      "source": "wired",
-      "title": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs",
-      "summary": "Here are the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
-      "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-      "published": "Sun, 29 Nov 2026 20:35:24 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:48.029388"
+      "crawled_at": "2026-11-30T04:57:57.954849"
     },
     {
       "source": "wired",
@@ -288,31 +314,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:48.029425"
-    },
-    {
-      "source": "wired",
-      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-      "summary": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
-      "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
-      "published": "Sun, 29 Nov 2026 18:40:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-11-29T23:27:48.029453"
-    },
-    {
-      "source": "wired",
-      "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
-      "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
-      "link": "https://www.wired.com/live/cyber-monday-live-2026/",
-      "published": "Sun, 29 Nov 2026 16:41:29 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Security",
-      "crawled_at": "2026-11-29T23:27:48.029485"
+      "crawled_at": "2026-11-30T04:57:57.954895"
     }
   ]
 }
