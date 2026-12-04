@@ -1,329 +1,327 @@
 {
-  "last_updated": "2026-12-04T09:22:00.003822",
+  "last_updated": "2026-12-04T20:01:16.118252",
   "news_count": 25,
   "news": [
     {
       "source": "techcrunch",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published": "Fri, 04 Dec 2026 18:52:15 +0000",
+      "keywords": [
+        "API"
+      ],
+      "category": "Hardware",
+      "crawled_at": "2026-12-04T20:01:15.428286"
+    },
+    {
+      "source": "techcrunch",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "published": "Fri, 04 Dec 2026 14:29:53 +0000",
+      "keywords": [
+        "Go",
+        "Amazon",
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-04T20:01:15.428334"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "published": "Fri, 04 Dec 2026 14:14:01 +0000",
+      "keywords": [
+        "Startup",
+        "AR"
+      ],
+      "category": "Startup",
+      "crawled_at": "2026-12-04T20:01:15.428371"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-04T20:01:15.428396"
+    },
+    {
+      "source": "techcrunch",
       "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
       "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "published": "Fri, 04 Dec 2026 08:50:43 +0000",
       "keywords": [
         "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.324396"
-    },
-    {
-      "source": "techcrunch",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "published": "Fri, 04 Dec 2026 00:38:56 +0000",
-      "keywords": [
-        "AI",
-        "Anthropic",
-        "Go",
         "Startup",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.324428"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "published": "Fri, 04 Dec 2026 00:35:52 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.324457"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "published": "Fri, 04 Dec 2026 00:14:12 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.324479"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "published": "Thu, 03 Dec 2026 23:49:46 +0000",
-      "keywords": [
-        "AI",
-        "Startup",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.324498"
+      "crawled_at": "2026-12-04T20:01:15.428429"
     },
     {
       "source": "theverge",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the",
-      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "published": "2026-12-03T19:06:25-05:00",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "published": "2026-12-04T14:27:07-05:00",
+      "keywords": [],
+      "category": "Tech News",
+      "crawled_at": "2026-12-04T20:01:15.530059"
+    },
+    {
+      "source": "theverge",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "published": "2026-12-04T13:45:03-05:00",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-04T20:01:15.530110"
+    },
+    {
+      "source": "theverge",
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "published": "2026-12-04T12:53:03-05:00",
       "keywords": [
         "AI",
         "Go",
-        "Tesla",
+        "Apple",
+        "Amazon",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.476318"
+      "crawled_at": "2026-12-04T20:01:15.530147"
     },
     {
       "source": "theverge",
-      "title": "Silicon Valley, is this your king?",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "published": "2026-12-03T18:15:00-05:00",
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you'v",
+      "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "published": "2026-12-04T11:00:12-05:00",
       "keywords": [
-        "AI",
-        "Go"
+        "iPhone",
+        "iOS",
+        "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.476359"
+      "category": "Mobile",
+      "crawled_at": "2026-12-04T20:01:15.530189"
     },
     {
       "source": "theverge",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "published": "2026-12-03T17:59:14-05:00",
+      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new ",
+      "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "published": "2026-12-04T11:00:00-05:00",
       "keywords": [
-        "AI",
-        "REST",
-        "Cloud",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.476395"
-    },
-    {
-      "source": "theverge",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid",
-      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "published": "2026-12-03T16:47:18-05:00",
-      "keywords": [
-        "AI",
-        "Security",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.476429"
-    },
-    {
-      "source": "theverge",
-      "title": "Congress to Jensen: Seriously?",
-      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the",
-      "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "published": "2026-12-03T16:36:56-05:00",
-      "keywords": [
-        "AI",
-        "API",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:58.476455"
+      "category": "Mobile",
+      "crawled_at": "2026-12-04T20:01:15.530230"
     },
     {
       "source": "hackernews",
-      "title": "Avoiding embarrassment is getting expensive",
-      "summary": "Article URL: https://tornikeo.com/avoiding-embarrassment/\nComments URL: https://news.ycombinator.com/item?id=50757548\nPoints: 7\n# Comments: 0",
-      "link": "https://tornikeo.com/avoiding-embarrassment/",
-      "published": "Fri, 04 Dec 2026 07:29:18 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-04T09:21:59.738303"
-    },
-    {
-      "source": "hackernews",
-      "title": "Intellectual Debt After Generative AI",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 98\n# Comments: 47",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "published": "Fri, 04 Dec 2026 07:24:44 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:59.738335"
-    },
-    {
-      "source": "hackernews",
-      "title": "Future of Software Is Open Source",
-      "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/\nComments URL: https://news.ycombinator.com/item?id=50757204\nPoints: 52\n# Comments: 29",
-      "link": "https://bexx.io/post/future-of-software-is-open-source/",
-      "published": "Fri, 04 Dec 2026 06:34:56 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-04T09:21:59.738364"
-    },
-    {
-      "source": "hackernews",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/\nComments URL: https://news.ycombinator.com/item?id=50756729\nPoints: 203\n# Comments: 101",
-      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "published": "Fri, 04 Dec 2026 05:16:56 +0000",
-      "keywords": [
-        "Go",
-        "Security",
-        "Google",
-        "AR"
-      ],
-      "category": "Security",
-      "crawled_at": "2026-12-04T09:21:59.738390"
-    },
-    {
-      "source": "hackernews",
-      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10\nComments URL: https://news.ycombinator.com/item?id=50756380\nPoints: 86\n# Comments: 3",
-      "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "published": "Fri, 04 Dec 2026 04:17:06 +0000",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "summary": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 7\n# Comments: 0",
+      "link": "https://github.com/needlestack/lest-c64",
+      "published": "Fri, 04 Dec 2026 19:33:25 +0000",
       "keywords": [
         "Git",
         "GitHub",
         "AR"
       ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-04T09:21:59.738419"
+      "category": "AI/ML",
+      "crawled_at": "2026-12-04T20:01:15.932926"
     },
     {
-      "source": "arstechnica",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "published": "Thu, 03 Dec 2026 22:46:16 +0000",
+      "source": "hackernews",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 5\n# Comments: 0",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "published": "Fri, 04 Dec 2026 19:32:35 +0000",
       "keywords": [
-        "Crypto",
-        "AR"
-      ],
-      "category": "Blockchain",
-      "crawled_at": "2026-12-04T09:21:59.876188"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
-      "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "published": "Thu, 03 Dec 2026 22:27:30 +0000",
-      "keywords": [
-        "React",
+        "Anthropic",
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-04T09:21:59.876222"
+      "crawled_at": "2026-12-04T20:01:15.932970"
+    },
+    {
+      "source": "hackernews",
+      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+      "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html\nComments URL: https://news.ycombinator.com/item?id=50765576\nPoints: 3\n# Comments: 0",
+      "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+      "published": "Fri, 04 Dec 2026 19:23:31 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-04T20:01:15.933016"
+    },
+    {
+      "source": "hackernews",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/\nComments URL: https://news.ycombinator.com/item?id=50764816\nPoints: 40\n# Comments: 1",
+      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "published": "Fri, 04 Dec 2026 18:28:08 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-04T20:01:15.933051"
+    },
+    {
+      "source": "hackernews",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/\nComments URL: https://news.ycombinator.com/item?id=50764602\nPoints: 55\n# Comments: 5",
+      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "published": "Fri, 04 Dec 2026 18:12:51 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-04T20:01:15.933087"
     },
     {
       "source": "arstechnica",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "published": "Thu, 03 Dec 2026 21:38:30 +0000",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published": "Fri, 04 Dec 2026 19:48:39 +0000",
       "keywords": [
         "AI",
-        "Amazon"
+        "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T09:21:59.876242"
+      "crawled_at": "2026-12-04T20:01:16.016888"
     },
     {
       "source": "arstechnica",
-      "title": "Two intact royal tombs discovered in Guatemalan jungle",
-      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
-      "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-      "published": "Thu, 03 Dec 2026 20:35:00 +0000",
-      "keywords": [],
+      "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine",
+      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "published": "Fri, 04 Dec 2026 19:39:23 +0000",
+      "keywords": [
+        "AR"
+      ],
       "category": "Tech News",
-      "crawled_at": "2026-12-04T09:21:59.876265"
+      "crawled_at": "2026-12-04T20:01:16.016923"
     },
     {
       "source": "arstechnica",
-      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-      "summary": "Happy Rocky Day!",
-      "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
-      "published": "Thu, 03 Dec 2026 20:22:32 +0000",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "published": "Fri, 04 Dec 2026 18:27:06 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-04T20:01:16.016946"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "published": "Fri, 04 Dec 2026 17:37:42 +0000",
       "keywords": [
         "AR"
       ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-04T09:21:59.876281"
+      "category": "Tech News",
+      "crawled_at": "2026-12-04T20:01:16.016972"
     },
     {
-      "source": "wired",
-      "title": "Disney Plus Discount Codes: 52% Off December 2026",
-      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "link": "https://www.wired.com/story/disney-plus-discounts/",
-      "published": "Fri, 04 Dec 2026 06:00:00 +0000",
+      "source": "arstechnica",
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+      "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+      "published": "Fri, 04 Dec 2026 17:10:18 +0000",
       "keywords": [
         "AR"
       ],
-      "category": "Programming",
-      "crawled_at": "2026-12-04T09:22:00.003572"
+      "category": "Tech News",
+      "crawled_at": "2026-12-04T20:01:16.016998"
     },
     {
       "source": "wired",
-      "title": "Surfshark Promo Codes: 87% Off | December 2026",
-      "summary": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-      "link": "https://www.wired.com/story/surfshark-coupon/",
-      "published": "Fri, 04 Dec 2026 06:00:00 +0000",
+      "title": "Jensen Huang’s Testimony Was an Embarrassment",
+      "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
+      "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+      "published": "Fri, 04 Dec 2026 16:00:00 +0000",
       "keywords": [
+        "AI",
+        "Go",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-04T20:01:16.118023"
+    },
+    {
+      "source": "wired",
+      "title": "Uncrustables Is the Nvidia of Snacks",
+      "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
+      "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+      "published": "Fri, 04 Dec 2026 15:39:27 +0000",
+      "keywords": [
+        "Rust",
+        "Go",
         "AR"
       ],
       "category": "Programming",
-      "crawled_at": "2026-12-04T09:22:00.003600"
+      "crawled_at": "2026-12-04T20:01:16.118060"
     },
     {
       "source": "wired",
-      "title": "Hoka Coupon Codes: 30% Off in December 2026",
-      "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
-      "link": "https://www.wired.com/story/hoka-coupon-code/",
-      "published": "Fri, 04 Dec 2026 06:00:00 +0000",
-      "keywords": [],
-      "category": "Programming",
-      "crawled_at": "2026-12-04T09:22:00.003634"
-    },
-    {
-      "source": "wired",
-      "title": "Lenovo Coupon Codes: 15% Off in December 2026",
-      "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-      "link": "https://www.wired.com/story/lenovo-coupon-code/",
-      "published": "Fri, 04 Dec 2026 06:00:00 +0000",
+      "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+      "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
+      "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+      "published": "Fri, 04 Dec 2026 12:00:00 +0000",
       "keywords": [
-        "Gaming"
+        "Git",
+        "AR"
       ],
-      "category": "Programming",
-      "crawled_at": "2026-12-04T09:22:00.003661"
+      "category": "Tech News",
+      "crawled_at": "2026-12-04T20:01:16.118104"
     },
     {
       "source": "wired",
-      "title": "30% Off Canon Promo Codes | December 2026",
-      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-      "link": "https://www.wired.com/story/canon-promo-code/",
-      "published": "Fri, 04 Dec 2026 06:00:00 +0000",
-      "keywords": [],
-      "category": "Programming",
-      "crawled_at": "2026-12-04T09:22:00.003680"
+      "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
+      "summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
+      "link": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
+      "published": "Fri, 04 Dec 2026 11:36:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-04T20:01:16.118137"
+    },
+    {
+      "source": "wired",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "published": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "keywords": [
+        "AI",
+        "Amazon",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-04T20:01:16.118169"
     }
   ]
 }
