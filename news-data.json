@@ -1,71 +1,124 @@
 {
-  "last_updated": "2026-12-04T20:01:16.118252",
+  "last_updated": "2026-12-05T05:03:32.391010",
   "news_count": 25,
   "news": [
     {
       "source": "techcrunch",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "published": "Fri, 04 Dec 2026 18:52:15 +0000",
-      "keywords": [
-        "API"
-      ],
-      "category": "Hardware",
-      "crawled_at": "2026-12-04T20:01:15.428286"
-    },
-    {
-      "source": "techcrunch",
-      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
-      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
-      "published": "Fri, 04 Dec 2026 14:29:53 +0000",
-      "keywords": [
-        "Go",
-        "Amazon",
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-04T20:01:15.428334"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "published": "Fri, 04 Dec 2026 14:14:01 +0000",
-      "keywords": [
-        "Startup",
-        "AR"
-      ],
-      "category": "Startup",
-      "crawled_at": "2026-12-04T20:01:15.428371"
-    },
-    {
-      "source": "techcrunch",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "published": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "keywords": [
-        "AI"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:15.428396"
-    },
-    {
-      "source": "techcrunch",
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "published": "Fri, 04 Dec 2026 08:50:43 +0000",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
       "keywords": [
         "AI",
-        "Startup",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:15.428429"
+      "crawled_at": "2026-12-05T05:03:29.425216"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T05:03:29.425264"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "published": "Fri, 04 Dec 2026 22:22:13 +0000",
+      "keywords": [],
+      "category": "Tech News",
+      "crawled_at": "2026-12-05T05:03:29.425299"
+    },
+    {
+      "source": "techcrunch",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "keywords": [
+        "Go",
+        "AR"
+      ],
+      "category": "Hardware",
+      "crawled_at": "2026-12-05T05:03:29.425328"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "REST",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T05:03:29.425352"
+    },
+    {
+      "source": "theverge",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its ",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "published": "2026-12-04T18:32:35-05:00",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T05:03:29.537353"
+    },
+    {
+      "source": "theverge",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO ",
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "published": "2026-12-04T17:57:28-05:00",
+      "keywords": [
+        "AI",
+        "Apple",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T05:03:29.537400"
+    },
+    {
+      "source": "theverge",
+      "title": "Drugs aren’t good for everyone",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]",
+      "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "published": "2026-12-04T17:57:14-05:00",
+      "keywords": [
+        "Go",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-05T05:03:29.537452"
+    },
+    {
+      "source": "theverge",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Explor",
+      "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "published": "2026-12-04T16:42:36-05:00",
+      "keywords": [
+        "Go",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-05T05:03:29.537499"
     },
     {
       "source": "theverge",
@@ -75,186 +128,140 @@
       "published": "2026-12-04T14:27:07-05:00",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:15.530059"
-    },
-    {
-      "source": "theverge",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "published": "2026-12-04T13:45:03-05:00",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:15.530110"
-    },
-    {
-      "source": "theverge",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [&#8230;]",
-      "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "published": "2026-12-04T12:53:03-05:00",
-      "keywords": [
-        "AI",
-        "Go",
-        "Apple",
-        "Amazon",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:15.530147"
-    },
-    {
-      "source": "theverge",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you'v",
-      "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "published": "2026-12-04T11:00:12-05:00",
-      "keywords": [
-        "iPhone",
-        "iOS",
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-04T20:01:15.530189"
-    },
-    {
-      "source": "theverge",
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new ",
-      "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-      "published": "2026-12-04T11:00:00-05:00",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-04T20:01:15.530230"
+      "crawled_at": "2026-12-05T05:03:29.537549"
     },
     {
       "source": "hackernews",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "summary": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 7\n# Comments: 0",
-      "link": "https://github.com/needlestack/lest-c64",
-      "published": "Fri, 04 Dec 2026 19:33:25 +0000",
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "summary": "Article URL: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html\nComments URL: https://news.ycombinator.com/item?id=50770069\nPoints: 14\n# Comments: 19",
+      "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "published": "Sat, 05 Dec 2026 03:53:54 +0000",
       "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T05:03:32.082379"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...\n\nComments URL: https://news.ycombinator.com/item?id=50769342\nPoints: 126\n# Comments: 74",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "published": "Sat, 05 Dec 2026 01:56:13 +0000",
+      "keywords": [
+        "AI",
+        "OpenAI",
         "Git",
         "GitHub",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:15.932926"
+      "crawled_at": "2026-12-05T05:03:32.082421"
     },
     {
       "source": "hackernews",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 5\n# Comments: 0",
-      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "published": "Fri, 04 Dec 2026 19:32:35 +0000",
-      "keywords": [
-        "Anthropic",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:15.932970"
-    },
-    {
-      "source": "hackernews",
-      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-      "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html\nComments URL: https://news.ycombinator.com/item?id=50765576\nPoints: 3\n# Comments: 0",
-      "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
-      "published": "Fri, 04 Dec 2026 19:23:31 +0000",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "summary": "Article URL: https://tinybrowser.ericc.ch/\nComments URL: https://news.ycombinator.com/item?id=50769304\nPoints: 66\n# Comments: 35",
+      "link": "https://tinybrowser.ericc.ch/",
+      "published": "Sat, 05 Dec 2026 01:48:41 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:15.933016"
+      "crawled_at": "2026-12-05T05:03:32.082456"
     },
     {
       "source": "hackernews",
-      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/\nComments URL: https://news.ycombinator.com/item?id=50764816\nPoints: 40\n# Comments: 1",
-      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-      "published": "Fri, 04 Dec 2026 18:28:08 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:15.933051"
-    },
-    {
-      "source": "hackernews",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/\nComments URL: https://news.ycombinator.com/item?id=50764602\nPoints: 55\n# Comments: 5",
-      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "published": "Fri, 04 Dec 2026 18:12:51 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:15.933087"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "published": "Fri, 04 Dec 2026 19:48:39 +0000",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "summary": "Article URL: https://andonlabs.com/evals/mmm-bench\nComments URL: https://news.ycombinator.com/item?id=50769052\nPoints: 19\n# Comments: 13",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "published": "Sat, 05 Dec 2026 01:02:50 +0000",
       "keywords": [
         "AI",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:16.016888"
+      "crawled_at": "2026-12-05T05:03:32.082483"
     },
     {
-      "source": "arstechnica",
-      "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine",
-      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-      "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-      "published": "Fri, 04 Dec 2026 19:39:23 +0000",
+      "source": "hackernews",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 356\n# Comments: 147",
+      "link": "https://echo.ls/dots-cwc/",
+      "published": "Sat, 05 Dec 2026 00:32:42 +0000",
       "keywords": [
+        "AI",
+        "OpenAI",
         "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:16.016923"
-    },
-    {
-      "source": "arstechnica",
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-      "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "published": "Fri, 04 Dec 2026 18:27:06 +0000",
-      "keywords": [
-        "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:16.016946"
+      "crawled_at": "2026-12-05T05:03:32.082508"
     },
     {
       "source": "arstechnica",
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "published": "Fri, 04 Dec 2026 17:37:42 +0000",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "published": "Fri, 04 Dec 2026 22:52:03 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:16.016972"
+      "crawled_at": "2026-12-05T05:03:32.238544"
     },
     {
       "source": "arstechnica",
-      "title": "Research roundup: 6 cool science stories we almost missed",
-      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-      "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-      "published": "Fri, 04 Dec 2026 17:10:18 +0000",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "published": "Fri, 04 Dec 2026 22:14:15 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:16.016998"
+      "crawled_at": "2026-12-05T05:03:32.238581"
+    },
+    {
+      "source": "arstechnica",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "published": "Fri, 04 Dec 2026 21:12:07 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-05T05:03:32.238616"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "published": "Fri, 04 Dec 2026 20:37:49 +0000",
+      "keywords": [
+        "AWS",
+        "Startup",
+        "AR"
+      ],
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-05T05:03:32.238645"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "published": "Fri, 04 Dec 2026 20:09:20 +0000",
+      "keywords": [
+        "Rust",
+        "Go",
+        "Google",
+        "AR"
+      ],
+      "category": "Programming",
+      "crawled_at": "2026-12-05T05:03:32.238667"
     },
     {
       "source": "wired",
@@ -268,7 +275,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:16.118023"
+      "crawled_at": "2026-12-05T05:03:32.390647"
     },
     {
       "source": "wired",
@@ -282,7 +289,7 @@
         "AR"
       ],
       "category": "Programming",
-      "crawled_at": "2026-12-04T20:01:16.118060"
+      "crawled_at": "2026-12-05T05:03:32.390687"
     },
     {
       "source": "wired",
@@ -295,7 +302,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:16.118104"
+      "crawled_at": "2026-12-05T05:03:32.390732"
     },
     {
       "source": "wired",
@@ -307,7 +314,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-04T20:01:16.118137"
+      "crawled_at": "2026-12-05T05:03:32.390765"
     },
     {
       "source": "wired",
@@ -321,7 +328,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-04T20:01:16.118169"
+      "crawled_at": "2026-12-05T05:03:32.390801"
     }
   ]
 }
