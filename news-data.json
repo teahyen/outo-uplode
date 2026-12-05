@@ -1,215 +1,227 @@
 {
-  "last_updated": "2026-12-05T14:51:40.095035",
+  "last_updated": "2026-12-05T23:34:50.122125",
   "news_count": 25,
   "news": [
     {
       "source": "techcrunch",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-05T14:51:39.167359"
-    },
-    {
-      "source": "techcrunch",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "Sat, 05 Dec 2026 20:22:40 +0000",
       "keywords": [
         "AI",
         "OpenAI",
-        "AR"
+        "Anthropic",
+        "Crypto",
+        "Security"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-05T14:51:39.167394"
+      "crawled_at": "2026-12-05T23:34:48.414936"
     },
     {
       "source": "techcrunch",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "published": "Fri, 04 Dec 2026 22:22:13 +0000",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T23:34:48.414972"
+    },
+    {
+      "source": "techcrunch",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "published": "Sat, 05 Dec 2026 17:00:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-05T23:34:48.415013"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published": "Sat, 05 Dec 2026 16:45:11 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T23:34:48.415042"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "published": "Sat, 05 Dec 2026 16:15:00 +0000",
+      "keywords": [
+        "AI",
+        "Go"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T23:34:48.415067"
+    },
+    {
+      "source": "theverge",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "published": "2026-12-05T17:46:47-05:00",
+      "keywords": [
+        "AI",
+        "Security",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T23:34:48.519408"
+    },
+    {
+      "source": "theverge",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]",
+      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "published": "2026-12-05T15:55:57-05:00",
       "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.167426"
+      "category": "Mobile",
+      "crawled_at": "2026-12-05T23:34:48.519457"
     },
     {
-      "source": "techcrunch",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "source": "theverge",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a [&#8",
+      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "published": "2026-12-05T15:33:04-05:00",
       "keywords": [
-        "Go",
+        "AI",
         "AR"
       ],
-      "category": "Hardware",
-      "crawled_at": "2026-12-05T14:51:39.167448"
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T23:34:48.519497"
     },
     {
-      "source": "techcrunch",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "source": "theverge",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "published": "2026-12-05T14:49:32-05:00",
       "keywords": [
         "AI",
         "OpenAI",
-        "REST",
-        "AR"
+        "Anthropic",
+        "Go",
+        "AWS"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-05T14:51:39.167464"
+      "crawled_at": "2026-12-05T23:34:48.519540"
     },
     {
       "source": "theverge",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its ",
-      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "published": "2026-12-04T18:32:35-05:00",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-05T14:51:39.249044"
-    },
-    {
-      "source": "theverge",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO ",
-      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "published": "2026-12-04T17:57:28-05:00",
-      "keywords": [
-        "AI",
-        "Apple",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-05T14:51:39.249081"
-    },
-    {
-      "source": "theverge",
-      "title": "Drugs aren’t good for everyone",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]",
-      "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "published": "2026-12-04T17:57:14-05:00",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instrumen",
+      "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "published": "2026-12-05T11:00:00-05:00",
       "keywords": [
         "Go",
+        "Google",
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.249119"
-    },
-    {
-      "source": "theverge",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Explor",
-      "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "published": "2026-12-04T16:42:36-05:00",
-      "keywords": [
-        "Go",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.249158"
-    },
-    {
-      "source": "theverge",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "published": "2026-12-04T14:27:07-05:00",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.249195"
+      "crawled_at": "2026-12-05T23:34:48.519596"
     },
     {
       "source": "hackernews",
-      "title": "Website where an animated cat generates your password",
-      "summary": "Article URL: https://www.catpassword.com\nComments URL: https://news.ycombinator.com/item?id=50773516\nPoints: 24\n# Comments: 6",
-      "link": "https://www.catpassword.com",
-      "published": "Sat, 05 Dec 2026 13:49:49 +0000",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "summary": "Article URL: https://d20bench.com\nComments URL: https://news.ycombinator.com/item?id=50778122\nPoints: 7\n# Comments: 1",
+      "link": "https://d20bench.com",
+      "published": "Sat, 05 Dec 2026 21:38:56 +0000",
       "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.879527"
-    },
-    {
-      "source": "hackernews",
-      "title": "Why not rewrite ESLint in Rust?",
-      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626\nComments URL: https://news.ycombinator.com/item?id=50773224\nPoints: 66\n# Comments: 63",
-      "link": "https://github.com/eslint/eslint/discussions/21626",
-      "published": "Sat, 05 Dec 2026 13:19:55 +0000",
-      "keywords": [
-        "Rust",
-        "Git",
-        "GitHub",
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-05T14:51:39.879560"
-    },
-    {
-      "source": "hackernews",
-      "title": "EmuStudio 0.50 – write and debug code on vintage computers",
-      "summary": "Article URL: https://www.emustudio.net/\nComments URL: https://news.ycombinator.com/item?id=50773113\nPoints: 7\n# Comments: 2",
-      "link": "https://www.emustudio.net/",
-      "published": "Sat, 05 Dec 2026 13:07:21 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-05T14:51:39.879589"
-    },
-    {
-      "source": "hackernews",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "summary": "Article URL: https://github.com/openai/mcpfs\nComments URL: https://news.ycombinator.com/item?id=50773105\nPoints: 4\n# Comments: 0",
-      "link": "https://github.com/openai/mcpfs",
-      "published": "Sat, 05 Dec 2026 13:06:08 +0000",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Git",
-        "GitHub",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-05T14:51:39.879606"
+      "crawled_at": "2026-12-05T23:34:49.835290"
     },
     {
       "source": "hackernews",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\nComments URL: https://news.ycombinator.com/item?id=50772977\nPoints: 55\n# Comments: 11",
-      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "published": "Sat, 05 Dec 2026 12:51:07 +0000",
+      "title": "RSS Still Works",
+      "summary": "Article URL: https://toolbox.rss.here.now/\nComments URL: https://news.ycombinator.com/item?id=50778105\nPoints: 158\n# Comments: 60",
+      "link": "https://toolbox.rss.here.now/",
+      "published": "Sat, 05 Dec 2026 21:37:19 +0000",
       "keywords": [
-        "Git",
-        "GitHub",
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.879635"
+      "crawled_at": "2026-12-05T23:34:49.835334"
+    },
+    {
+      "source": "hackernews",
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/\nComments URL: https://news.ycombinator.com/item?id=50778103\nPoints: 24\n# Comments: 2",
+      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "published": "Sat, 05 Dec 2026 21:37:08 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-05T23:34:49.835375"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "summary": "Article URL: https://www.openbridge.no\nComments URL: https://news.ycombinator.com/item?id=50778049\nPoints: 82\n# Comments: 10",
+      "link": "https://www.openbridge.no",
+      "published": "Sat, 05 Dec 2026 21:31:51 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-05T23:34:49.835406"
+    },
+    {
+      "source": "hackernews",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/\nComments URL: https://news.ycombinator.com/item?id=50777949\nPoints: 104\n# Comments: 27",
+      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "published": "Sat, 05 Dec 2026 21:20:56 +0000",
+      "keywords": [
+        "AI",
+        "Go",
+        "Google",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-05T23:34:49.835435"
     },
     {
       "source": "arstechnica",
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "published": "Sat, 05 Dec 2026 20:24:32 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-05T23:34:49.981689"
+    },
+    {
+      "source": "arstechnica",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "published": "Sat, 05 Dec 2026 12:00:40 +0000",
       "keywords": [
+        "Go",
+        "Security",
         "AR"
       ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.999492"
+      "category": "Security",
+      "crawled_at": "2026-12-05T23:34:49.981722"
     },
     {
       "source": "arstechnica",
@@ -221,7 +233,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.999522"
+      "crawled_at": "2026-12-05T23:34:49.981753"
     },
     {
       "source": "arstechnica",
@@ -233,7 +245,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.999543"
+      "crawled_at": "2026-12-05T23:34:49.981781"
     },
     {
       "source": "arstechnica",
@@ -245,21 +257,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:39.999569"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "published": "Fri, 04 Dec 2026 20:37:49 +0000",
-      "keywords": [
-        "AWS",
-        "Startup",
-        "AR"
-      ],
-      "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-05T14:51:39.999589"
+      "crawled_at": "2026-12-05T23:34:49.981814"
     },
     {
       "source": "wired",
@@ -271,7 +269,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-05T14:51:40.094871"
+      "crawled_at": "2026-12-05T23:34:50.121884"
     },
     {
       "source": "wired",
@@ -281,7 +279,7 @@
       "published": "Sat, 05 Dec 2026 12:00:00 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:40.094913"
+      "crawled_at": "2026-12-05T23:34:50.121938"
     },
     {
       "source": "wired",
@@ -294,7 +292,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-05T14:51:40.094937"
+      "crawled_at": "2026-12-05T23:34:50.121972"
     },
     {
       "source": "wired",
@@ -306,7 +304,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-05T14:51:40.094963"
+      "crawled_at": "2026-12-05T23:34:50.122006"
     },
     {
       "source": "wired",
@@ -319,7 +317,7 @@
         "Amazon"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-05T14:51:40.094982"
+      "crawled_at": "2026-12-05T23:34:50.122032"
     }
   ]
 }
