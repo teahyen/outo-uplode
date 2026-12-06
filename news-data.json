@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T04:44:18.901621",
+  "last_updated": "2026-12-06T14:50:30.139914",
   "news_count": 25,
   "news": [
     {
@@ -16,7 +16,7 @@
         "Security"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.471482"
+      "crawled_at": "2026-12-06T14:50:27.403422"
     },
     {
       "source": "techcrunch",
@@ -28,7 +28,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.471513"
+      "crawled_at": "2026-12-06T14:50:27.403454"
     },
     {
       "source": "techcrunch",
@@ -40,7 +40,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-06T04:44:18.471545"
+      "crawled_at": "2026-12-06T14:50:27.403488"
     },
     {
       "source": "techcrunch",
@@ -52,7 +52,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.471567"
+      "crawled_at": "2026-12-06T14:50:27.403512"
     },
     {
       "source": "techcrunch",
@@ -65,7 +65,35 @@
         "Go"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.471585"
+      "crawled_at": "2026-12-06T14:50:27.403531"
+    },
+    {
+      "source": "theverge",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Mic",
+      "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "published": "2026-12-06T09:00:00-05:00",
+      "keywords": [
+        "AI",
+        "Microsoft",
+        "Windows",
+        "Linux",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-06T14:50:27.536350"
+    },
+    {
+      "source": "theverge",
+      "title": "There are too many yearly app recaps",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with",
+      "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "published": "2026-12-06T08:00:00-05:00",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-06T14:50:27.536411"
     },
     {
       "source": "theverge",
@@ -79,7 +107,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.712485"
+      "crawled_at": "2026-12-06T14:50:27.536444"
     },
     {
       "source": "theverge",
@@ -89,7 +117,7 @@
       "published": "2026-12-05T15:55:57-05:00",
       "keywords": [],
       "category": "Mobile",
-      "crawled_at": "2026-12-06T04:44:18.712531"
+      "crawled_at": "2026-12-06T14:50:27.536475"
     },
     {
       "source": "theverge",
@@ -102,102 +130,83 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.712563"
-    },
-    {
-      "source": "theverge",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "published": "2026-12-05T14:49:32-05:00",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Anthropic",
-        "Go",
-        "AWS"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.712598"
-    },
-    {
-      "source": "theverge",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instrumen",
-      "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "published": "2026-12-05T11:00:00-05:00",
-      "keywords": [
-        "Go",
-        "Google",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-06T04:44:18.712644"
+      "crawled_at": "2026-12-06T14:50:27.536505"
     },
     {
       "source": "hackernews",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/\nComments URL: https://news.ycombinator.com/item?id=50780836\nPoints: 15\n# Comments: 1",
-      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "published": "Sun, 06 Dec 2026 04:03:56 +0000",
-      "keywords": [
-        "AI",
-        "Microsoft",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.797340"
-    },
-    {
-      "source": "hackernews",
-      "title": "Practical Quantum Safe Bitcoin",
-      "summary": "Article URL: https://github.com/EspressoSystems/PQSB\nComments URL: https://news.ycombinator.com/item?id=50780464\nPoints: 10\n# Comments: 4",
-      "link": "https://github.com/EspressoSystems/PQSB",
-      "published": "Sun, 06 Dec 2026 03:01:19 +0000",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\nComments URL: https://news.ycombinator.com/item?id=50783703\nPoints: 60\n# Comments: 26",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "published": "Sun, 06 Dec 2026 13:36:11 +0000",
       "keywords": [
         "Git",
         "GitHub",
         "AR"
       ],
-      "category": "Blockchain",
-      "crawled_at": "2026-12-06T04:44:18.797372"
+      "category": "AI/ML",
+      "crawled_at": "2026-12-06T14:50:29.885849"
     },
     {
       "source": "hackernews",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50780294\nPoints: 23\n# Comments: 1",
-      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "published": "Sun, 06 Dec 2026 02:30:00 +0000",
+      "title": "An Antikythera Field Trip",
+      "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip\nComments URL: https://news.ycombinator.com/item?id=50783448\nPoints: 8\n# Comments: 1",
+      "link": "https://analogue.press/p/an-antikythera-field-trip",
+      "published": "Sun, 06 Dec 2026 12:57:20 +0000",
       "keywords": [
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.797396"
+      "category": "Tech News",
+      "crawled_at": "2026-12-06T14:50:29.885883"
     },
     {
       "source": "hackernews",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\nComments URL: https://news.ycombinator.com/item?id=50780204\nPoints: 33\n# Comments: 7",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "published": "Sun, 06 Dec 2026 02:14:12 +0000",
+      "title": "Local models are good enough now",
+      "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now\nComments URL: https://news.ycombinator.com/item?id=50783316\nPoints: 55\n# Comments: 21",
+      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "published": "Sun, 06 Dec 2026 12:32:50 +0000",
+      "keywords": [
+        "Go",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-06T14:50:29.885912"
+    },
+    {
+      "source": "hackernews",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\nComments URL: https://news.ycombinator.com/item?id=50781892\nPoints: 189\n# Comments: 96",
+      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "published": "Sun, 06 Dec 2026 07:53:47 +0000",
       "keywords": [
         "AI",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.797420"
+      "crawled_at": "2026-12-06T14:50:29.885939"
     },
     {
       "source": "hackernews",
-      "title": "Open Music Theory",
-      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/\nComments URL: https://news.ycombinator.com/item?id=50780145\nPoints: 62\n# Comments: 10",
-      "link": "https://viva.pressbooks.pub/openmusictheory/",
-      "published": "Sun, 06 Dec 2026 02:03:12 +0000",
+      "title": "Minisign 2 Is Here",
+      "summary": "Article URL: https://00f.net/2026/12/04/minisign2/\nComments URL: https://news.ycombinator.com/item?id=50781605\nPoints: 130\n# Comments: 14",
+      "link": "https://00f.net/2026/12/04/minisign2/",
+      "published": "Sun, 06 Dec 2026 06:49:14 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-06T04:44:18.797443"
+      "crawled_at": "2026-12-06T14:50:29.885964"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "published": "Sun, 06 Dec 2026 12:15:42 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-06T14:50:29.992935"
     },
     {
       "source": "arstechnica",
@@ -209,7 +218,7 @@
         "AR"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-06T04:44:18.840075"
+      "crawled_at": "2026-12-06T14:50:29.992965"
     },
     {
       "source": "arstechnica",
@@ -223,7 +232,7 @@
         "AR"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-06T04:44:18.840103"
+      "crawled_at": "2026-12-06T14:50:29.992987"
     },
     {
       "source": "arstechnica",
@@ -235,7 +244,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-06T04:44:18.840128"
+      "crawled_at": "2026-12-06T14:50:29.993012"
     },
     {
       "source": "arstechnica",
@@ -247,79 +256,64 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-06T04:44:18.840151"
-    },
-    {
-      "source": "arstechnica",
-      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "published": "Fri, 04 Dec 2026 21:12:07 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-06T04:44:18.840176"
+      "crawled_at": "2026-12-06T14:50:29.993034"
     },
     {
       "source": "wired",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "published": "Sat, 05 Dec 2026 13:00:00 +0000",
-      "keywords": [
-        "AI"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.901399"
-    },
-    {
-      "source": "wired",
-      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-      "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
-      "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-      "published": "Sat, 05 Dec 2026 12:00:00 +0000",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-06T04:44:18.901446"
-    },
-    {
-      "source": "wired",
-      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
-      "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-      "published": "Sat, 05 Dec 2026 11:30:00 +0000",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "published": "Sun, 06 Dec 2026 12:00:00 +0000",
       "keywords": [
         "AI",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-06T04:44:18.901471"
+      "crawled_at": "2026-12-06T14:50:30.139705"
     },
     {
       "source": "wired",
-      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-      "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
-      "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-      "published": "Sat, 05 Dec 2026 11:00:00 +0000",
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
+      "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+      "published": "Sun, 06 Dec 2026 11:30:00 +0000",
+      "keywords": [],
+      "category": "Tech News",
+      "crawled_at": "2026-12-06T14:50:30.139735"
+    },
+    {
+      "source": "wired",
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "link": "https://www.wired.com/review/akai-mpc-sample/",
+      "published": "Sun, 06 Dec 2026 11:05:00 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-06T14:50:30.139759"
+    },
+    {
+      "source": "wired",
+      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+      "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+      "published": "Sun, 06 Dec 2026 10:30:00 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-06T04:44:18.901499"
+      "crawled_at": "2026-12-06T14:50:30.139792"
     },
     {
       "source": "wired",
-      "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-      "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
-      "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-      "published": "Sat, 05 Dec 2026 10:30:00 +0000",
-      "keywords": [
-        "Hack",
-        "Amazon"
-      ],
-      "category": "Security",
-      "crawled_at": "2026-12-06T04:44:18.901520"
+      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+      "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+      "published": "Sun, 06 Dec 2026 10:00:00 +0000",
+      "keywords": [],
+      "category": "Tech News",
+      "crawled_at": "2026-12-06T14:50:30.139826"
     }
   ]
 }
