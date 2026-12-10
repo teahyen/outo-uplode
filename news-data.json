@@ -1,352 +1,331 @@
 {
-  "last_updated": "2026-12-09T19:36:26.973764",
+  "last_updated": "2026-12-10T11:57:08.354311",
   "news_count": 25,
   "news": [
     {
       "source": "techcrunch",
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-      "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "published": "Wed, 09 Dec 2026 19:11:23 +0000",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published": "Thu, 10 Dec 2026 02:00:00 +0000",
       "keywords": [
         "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-10T11:56:56.375112"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "keywords": [
+        "Cloud",
+        "AR"
+      ],
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-10T11:56:56.375152"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "keywords": [
+        "Rust",
         "Go",
         "Startup",
-        "Google",
+        "Git",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:25.991318"
+      "category": "Programming",
+      "crawled_at": "2026-12-10T11:56:56.375182"
     },
     {
       "source": "techcrunch",
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "summary": "Anthropic is also releasing a curated page of public artifacts.",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "published": "Wed, 09 Dec 2026 19:00:00 +0000",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:25.991356"
-    },
-    {
-      "source": "techcrunch",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "published": "Wed, 09 Dec 2026 17:50:19 +0000",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published": "Wed, 09 Dec 2026 22:19:32 +0000",
       "keywords": [
         "AI",
-        "Go",
-        "Google",
-        "Meta",
+        "Startup",
+        "Funding",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:25.991393"
+      "crawled_at": "2026-12-10T11:56:56.375209"
     },
     {
       "source": "techcrunch",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "published": "Wed, 09 Dec 2026 17:47:47 +0000",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "published": "Wed, 09 Dec 2026 21:48:56 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-10T11:56:56.375252"
+    },
+    {
+      "source": "theverge",
+      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvi",
+      "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+      "published": "2026-12-10T05:00:00-05:00",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Hardware",
+      "crawled_at": "2026-12-10T11:56:56.570643"
+    },
+    {
+      "source": "theverge",
+      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+      "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an in",
+      "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+      "published": "2026-12-10T00:00:00-05:00",
+      "keywords": [
+        "Security",
+        "AR"
+      ],
+      "category": "Security",
+      "crawled_at": "2026-12-10T11:56:56.570708"
+    },
+    {
+      "source": "theverge",
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Is",
+      "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "published": "2026-12-09T19:45:02-05:00",
+      "keywords": [
+        "Go",
+        "Microsoft",
+        "AR"
+      ],
+      "category": "Programming",
+      "crawled_at": "2026-12-10T11:56:56.570747"
+    },
+    {
+      "source": "theverge",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 ",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published": "2026-12-09T18:19:04-05:00",
       "keywords": [
         "AI",
         "ChatGPT",
         "GPT",
-        "Go",
-        "Apple"
+        "OpenAI",
+        "REST"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:25.991420"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "published": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "keywords": [
-        "AI",
-        "Amazon",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:25.991446"
+      "crawled_at": "2026-12-10T11:56:56.570794"
     },
     {
       "source": "theverge",
-      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
-      "summary": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which mat",
-      "link": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
-      "published": "2026-12-09T14:30:00-05:00",
-      "keywords": [
-        "Amazon",
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-09T19:36:26.152037"
-    },
-    {
-      "source": "theverge",
-      "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-      "summary": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, t",
-      "link": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-      "published": "2026-12-09T13:31:46-05:00",
-      "keywords": [
-        "AI",
-        "AR",
-        "Gaming"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.152094"
-    },
-    {
-      "source": "theverge",
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "published": "2026-12-09T13:20:18-05:00",
-      "keywords": [
-        "AI",
-        "AWS",
-        "Crypto",
-        "REST",
-        "Security"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.152139"
-    },
-    {
-      "source": "theverge",
-      "title": "Kodak brings back microfilm as a backup against digital data loss",
-      "summary": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms used to secure data in the wake o",
-      "link": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
-      "published": "2026-12-09T13:19:40-05:00",
-      "keywords": [
-        "AI",
-        "Go",
-        "Crypto",
-        "Security",
-        "Git"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.152176"
-    },
-    {
-      "source": "theverge",
-      "title": "Polymarket says gambling on anything is a First Amendment right",
-      "summary": "Polymarket is suing Utah over its attempt to ban prediction markets, arguing that it violates the right to free speech. In a lawsuit filed on Tuesday, Polymarket calls itself a \"publisher,\" claiming the \"speech\" it generates is protected by the First Amendment - and so are the trades directly tied t",
-      "link": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
-      "published": "2026-12-09T13:17:38-05:00",
-      "keywords": [
-        "AI",
-        "AWS",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.152210"
-    },
-    {
-      "source": "hackernews",
-      "title": "France bill would jail Monero and crypto-mixer users for five years",
-      "summary": "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s\nComments URL: https://news.ycombinator.com/item?id=50826852\nPoints: 35\n# Comments: 4",
-      "link": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-      "published": "Wed, 09 Dec 2026 18:48:27 +0000",
-      "keywords": [
-        "AI",
-        "Crypto",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.589991"
-    },
-    {
-      "source": "hackernews",
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\nComments URL: https://news.ycombinator.com/item?id=50826435\nPoints: 21\n# Comments: 1",
-      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "published": "Wed, 09 Dec 2026 18:24:12 +0000",
-      "keywords": [
-        "AI",
-        "Claude",
-        "Go",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.590032"
-    },
-    {
-      "source": "hackernews",
-      "title": "Proofs for Free",
-      "summary": "Article URL: https://elm-lang.org/news/proofs-for-free\nComments URL: https://news.ycombinator.com/item?id=50826406\nPoints: 34\n# Comments: 5",
-      "link": "https://elm-lang.org/news/proofs-for-free",
-      "published": "Wed, 09 Dec 2026 18:22:51 +0000",
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two feel like prime examples of what is captivating about classic cin",
+      "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "published": "2026-12-09T17:00:00-05:00",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-09T19:36:26.590065"
+      "crawled_at": "2026-12-10T11:56:56.570838"
     },
     {
       "source": "hackernews",
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/\nComments URL: https://news.ycombinator.com/item?id=50826306\nPoints: 96\n# Comments: 16",
-      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "published": "Wed, 09 Dec 2026 18:16:47 +0000",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/\nComments URL: https://news.ycombinator.com/item?id=50836606\nPoints: 72\n# Comments: 12",
+      "link": "https://maccus.fr/en/theta-danish-social-network/",
+      "published": "Thu, 10 Dec 2026 11:14:54 +0000",
+      "keywords": [
+        "Go",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-10T11:57:08.075249"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/\nComments URL: https://news.ycombinator.com/item?id=50836021\nPoints: 271\n# Comments: 179",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "published": "Thu, 10 Dec 2026 10:10:33 +0000",
+      "keywords": [
+        "Cloud",
+        "AR"
+      ],
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-10T11:57:08.075286"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "summary": "Article URL: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x\nComments URL: https://news.ycombinator.com/item?id=50835970\nPoints: 16\n# Comments: 1",
+      "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "published": "Thu, 10 Dec 2026 10:04:07 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-09T19:36:26.590101"
+      "crawled_at": "2026-12-10T11:57:08.075323"
     },
     {
       "source": "hackernews",
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "summary": "Article URL: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/\nComments URL: https://news.ycombinator.com/item?id=50825765\nPoints:",
-      "link": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "published": "Wed, 09 Dec 2026 17:39:04 +0000",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/\nComments URL: https://news.ycombinator.com/item?id=50835942\nPoints: 48\n# Comments: 35",
+      "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "published": "Thu, 10 Dec 2026 10:00:28 +0000",
+      "keywords": [
+        "Apple",
+        "iPhone",
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-10T11:57:08.075357"
+    },
+    {
+      "source": "hackernews",
+      "title": "Stolen ebike recovery, the FLIT way",
+      "summary": "Article URL: https://flit.bike/stolen-ebike-recovery-the-flit-way/\nComments URL: https://news.ycombinator.com/item?id=50835779\nPoints: 37\n# Comments: 31",
+      "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "published": "Thu, 10 Dec 2026 09:37:38 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-10T11:57:08.075388"
+    },
+    {
+      "source": "arstechnica",
+      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "published": "Wed, 09 Dec 2026 23:04:03 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-10T11:57:08.227556"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "published": "Wed, 09 Dec 2026 22:18:23 +0000",
       "keywords": [
         "AI",
-        "Go",
+        "Microsoft",
         "Windows",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.590137"
+      "crawled_at": "2026-12-10T11:57:08.227584"
     },
     {
       "source": "arstechnica",
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "published": "Wed, 09 Dec 2026 19:24:38 +0000",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-09T19:36:26.771305"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
-      "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "published": "Wed, 09 Dec 2026 19:11:57 +0000",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-09T19:36:26.771348"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-      "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-      "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-      "published": "Wed, 09 Dec 2026 17:57:19 +0000",
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "published": "Wed, 09 Dec 2026 21:49:28 +0000",
       "keywords": [
-        "AI",
-        "Git",
-        "AR"
+        "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.771372"
+      "crawled_at": "2026-12-10T11:57:08.227613"
     },
     {
       "source": "arstechnica",
-      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-      "summary": "Review calls emissions an “indisputable danger to human health.”",
-      "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
-      "published": "Wed, 09 Dec 2026 15:13:00 +0000",
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "summary": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
+      "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "published": "Wed, 09 Dec 2026 21:29:30 +0000",
+      "keywords": [
+        "Apple",
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-10T11:57:08.227643"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "published": "Wed, 09 Dec 2026 21:15:28 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Hardware",
+      "crawled_at": "2026-12-10T11:57:08.227677"
+    },
+    {
+      "source": "wired",
+      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
+      "summary": "Because “as many reps as possible” is their love language.",
+      "link": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
+      "published": "Thu, 10 Dec 2026 11:35:00 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-09T19:36:26.771409"
+      "crawled_at": "2026-12-10T11:57:08.354097"
     },
     {
-      "source": "arstechnica",
-      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
-      "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
-      "published": "Wed, 09 Dec 2026 14:58:49 +0000",
+      "source": "wired",
+      "title": "Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More",
+      "summary": "I tested portable speakers of all shapes and sizes, from pocket to party-sized.",
+      "link": "https://www.wired.com/story/best-bluetooth-speakers/",
+      "published": "Thu, 10 Dec 2026 11:30:00 +0000",
       "keywords": [
-        "AI",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-10T11:57:08.354132"
+    },
+    {
+      "source": "wired",
+      "title": "The 12 Best Gifts for Music Lovers",
+      "summary": "These hand-picked gift ideas are likely to delight anyone with a passion for music.",
+      "link": "https://www.wired.com/story/the-12-best-gifts-for-music-lovers/",
+      "published": "Thu, 10 Dec 2026 10:30:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-10T11:57:08.354158"
+    },
+    {
+      "source": "wired",
+      "title": "My Go-To Travel Outfit From Comfrt Is Half-Price",
+      "summary": "This sweatsuit has a built-in eye mask and was specifically designed for flights, but I’ve been living in it full-time.",
+      "link": "https://www.wired.com/story/comfrt-airplane-mode-deal/",
+      "published": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "keywords": [
+        "Go"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-10T11:57:08.354192"
+    },
+    {
+      "source": "wired",
+      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+      "summary": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
+      "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "keywords": [
         "Go",
-        "AWS",
-        "AR"
+        "AWS"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.771437"
-    },
-    {
-      "source": "wired",
-      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-      "summary": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
-      "link": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-      "published": "Wed, 09 Dec 2026 17:25:52 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.973545"
-    },
-    {
-      "source": "wired",
-      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
-      "summary": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.",
-      "link": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
-      "published": "Wed, 09 Dec 2026 14:02:25 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-09T19:36:26.973601"
-    },
-    {
-      "source": "wired",
-      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
-      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
-      "link": "https://www.wired.com/review/amazon-bee-eclipse/",
-      "published": "Wed, 09 Dec 2026 14:00:00 +0000",
-      "keywords": [
-        "AI",
-        "Amazon",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.973626"
-    },
-    {
-      "source": "wired",
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "published": "Wed, 09 Dec 2026 13:00:00 +0000",
-      "keywords": [
-        "AI",
-        "Go",
-        "Security",
-        "Hack",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.973663"
-    },
-    {
-      "source": "wired",
-      "title": "The Best Motorola Phones, From Signature 27 to Razr (2026)",
-      "summary": "Motorola phones may seem old-school, but they come in fun colors and run the gamut from flagship specs and flip phones to budget bargains.",
-      "link": "https://www.wired.com/story/best-motorola-phones/",
-      "published": "Wed, 09 Dec 2026 12:15:00 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-09T19:36:26.973688"
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-10T11:57:08.354230"
     }
   ]
 }
