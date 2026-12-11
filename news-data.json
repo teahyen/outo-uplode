@@ -1,331 +1,344 @@
 {
-  "last_updated": "2026-12-10T11:57:08.354311",
+  "last_updated": "2026-12-11T05:06:19.400471",
   "news_count": 25,
   "news": [
     {
       "source": "techcrunch",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "published": "Thu, 10 Dec 2026 02:00:00 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-10T11:56:56.375112"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
-      "keywords": [
-        "Cloud",
-        "AR"
-      ],
-      "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-10T11:56:56.375152"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "published": "Wed, 09 Dec 2026 22:26:39 +0000",
-      "keywords": [
-        "Rust",
-        "Go",
-        "Startup",
-        "Git",
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-10T11:56:56.375182"
-    },
-    {
-      "source": "techcrunch",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "published": "Wed, 09 Dec 2026 22:19:32 +0000",
-      "keywords": [
-        "AI",
-        "Startup",
-        "Funding",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-10T11:56:56.375209"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "published": "Wed, 09 Dec 2026 21:48:56 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:56:56.375252"
-    },
-    {
-      "source": "theverge",
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvi",
-      "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "published": "2026-12-10T05:00:00-05:00",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Hardware",
-      "crawled_at": "2026-12-10T11:56:56.570643"
-    },
-    {
-      "source": "theverge",
-      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-      "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an in",
-      "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-      "published": "2026-12-10T00:00:00-05:00",
-      "keywords": [
-        "Security",
-        "AR"
-      ],
-      "category": "Security",
-      "crawled_at": "2026-12-10T11:56:56.570708"
-    },
-    {
-      "source": "theverge",
-      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Is",
-      "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-      "published": "2026-12-09T19:45:02-05:00",
-      "keywords": [
-        "Go",
-        "Microsoft",
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-10T11:56:56.570747"
-    },
-    {
-      "source": "theverge",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 ",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "published": "2026-12-09T18:19:04-05:00",
-      "keywords": [
-        "AI",
-        "ChatGPT",
-        "GPT",
-        "OpenAI",
-        "REST"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-10T11:56:56.570794"
-    },
-    {
-      "source": "theverge",
-      "title": "Dune: Part Three ends the trilogy in breathtaking form",
-      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two feel like prime examples of what is captivating about classic cin",
-      "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
-      "published": "2026-12-09T17:00:00-05:00",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:56:56.570838"
-    },
-    {
-      "source": "hackernews",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/\nComments URL: https://news.ycombinator.com/item?id=50836606\nPoints: 72\n# Comments: 12",
-      "link": "https://maccus.fr/en/theta-danish-social-network/",
-      "published": "Thu, 10 Dec 2026 11:14:54 +0000",
-      "keywords": [
-        "Go",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:57:08.075249"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/\nComments URL: https://news.ycombinator.com/item?id=50836021\nPoints: 271\n# Comments: 179",
-      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "published": "Thu, 10 Dec 2026 10:10:33 +0000",
-      "keywords": [
-        "Cloud",
-        "AR"
-      ],
-      "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-10T11:57:08.075286"
-    },
-    {
-      "source": "hackernews",
-      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-      "summary": "Article URL: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x\nComments URL: https://news.ycombinator.com/item?id=50835970\nPoints: 16\n# Comments: 1",
-      "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-      "published": "Thu, 10 Dec 2026 10:04:07 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:57:08.075323"
-    },
-    {
-      "source": "hackernews",
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/\nComments URL: https://news.ycombinator.com/item?id=50835942\nPoints: 48\n# Comments: 35",
-      "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "published": "Thu, 10 Dec 2026 10:00:28 +0000",
-      "keywords": [
-        "Apple",
-        "iPhone",
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-10T11:57:08.075357"
-    },
-    {
-      "source": "hackernews",
-      "title": "Stolen ebike recovery, the FLIT way",
-      "summary": "Article URL: https://flit.bike/stolen-ebike-recovery-the-flit-way/\nComments URL: https://news.ycombinator.com/item?id=50835779\nPoints: 37\n# Comments: 31",
-      "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-      "published": "Thu, 10 Dec 2026 09:37:38 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:57:08.075388"
-    },
-    {
-      "source": "arstechnica",
-      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
-      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-      "published": "Wed, 09 Dec 2026 23:04:03 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:57:08.227556"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-      "published": "Wed, 09 Dec 2026 22:18:23 +0000",
-      "keywords": [
-        "AI",
-        "Microsoft",
-        "Windows",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-10T11:57:08.227584"
-    },
-    {
-      "source": "arstechnica",
-      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-      "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
-      "published": "Wed, 09 Dec 2026 21:49:28 +0000",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "published": "Fri, 11 Dec 2026 00:55:42 +0000",
       "keywords": [
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-10T11:57:08.227613"
+      "crawled_at": "2026-12-11T05:06:17.563656"
     },
     {
-      "source": "arstechnica",
-      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-      "summary": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
-      "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-      "published": "Wed, 09 Dec 2026 21:29:30 +0000",
+      "source": "techcrunch",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+      "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "published": "Thu, 10 Dec 2026 23:08:36 +0000",
       "keywords": [
-        "Apple",
+        "AI",
+        "Cloud",
         "AR"
       ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-10T11:57:08.227643"
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:17.563696"
     },
     {
-      "source": "arstechnica",
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "published": "Wed, 09 Dec 2026 21:15:28 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Hardware",
-      "crawled_at": "2026-12-10T11:57:08.227677"
-    },
-    {
-      "source": "wired",
-      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
-      "summary": "Because “as many reps as possible” is their love language.",
-      "link": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
-      "published": "Thu, 10 Dec 2026 11:35:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:57:08.354097"
-    },
-    {
-      "source": "wired",
-      "title": "Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More",
-      "summary": "I tested portable speakers of all shapes and sizes, from pocket to party-sized.",
-      "link": "https://www.wired.com/story/best-bluetooth-speakers/",
-      "published": "Thu, 10 Dec 2026 11:30:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:57:08.354132"
-    },
-    {
-      "source": "wired",
-      "title": "The 12 Best Gifts for Music Lovers",
-      "summary": "These hand-picked gift ideas are likely to delight anyone with a passion for music.",
-      "link": "https://www.wired.com/story/the-12-best-gifts-for-music-lovers/",
-      "published": "Thu, 10 Dec 2026 10:30:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:57:08.354158"
-    },
-    {
-      "source": "wired",
-      "title": "My Go-To Travel Outfit From Comfrt Is Half-Price",
-      "summary": "This sweatsuit has a built-in eye mask and was specifically designed for flights, but I’ve been living in it full-time.",
-      "link": "https://www.wired.com/story/comfrt-airplane-mode-deal/",
-      "published": "Thu, 10 Dec 2026 10:00:00 +0000",
-      "keywords": [
-        "Go"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-10T11:57:08.354192"
-    },
-    {
-      "source": "wired",
-      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-      "summary": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
-      "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
-      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "source": "techcrunch",
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "published": "Thu, 10 Dec 2026 22:56:36 +0000",
       "keywords": [
         "Go",
-        "AWS"
+        "VC",
+        "Google",
+        "AR"
       ],
-      "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-10T11:57:08.354230"
+      "category": "Startup",
+      "crawled_at": "2026-12-11T05:06:17.563751"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "published": "Thu, 10 Dec 2026 22:26:15 +0000",
+      "keywords": [
+        "Startup",
+        "Funding",
+        "AR"
+      ],
+      "category": "Startup",
+      "crawled_at": "2026-12-11T05:06:17.563787"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "published": "Thu, 10 Dec 2026 21:58:08 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:17.563819"
+    },
+    {
+      "source": "theverge",
+      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He as",
+      "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "published": "2026-12-10T21:57:18-05:00",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Programming",
+      "crawled_at": "2026-12-11T05:06:17.668858"
+    },
+    {
+      "source": "theverge",
+      "title": "Fallout season 3 streams in the summer",
+      "summary": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute long, but the clip shows the main cast of characters all in ver",
+      "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+      "published": "2026-12-10T20:59:20-05:00",
+      "keywords": [
+        "AI",
+        "Go",
+        "Amazon",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:17.668897"
+    },
+    {
+      "source": "theverge",
+      "title": "The next BioShock is a new shooter called Memento Mori",
+      "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on",
+      "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "published": "2026-12-10T20:29:29-05:00",
+      "keywords": [
+        "AI",
+        "iOS",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:17.668927"
+    },
+    {
+      "source": "theverge",
+      "title": "The Game Awards 2026: All the biggest news and trailers",
+      "summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “Free Palestine” and call for a boycott of Xbox and Game Pass.",
+      "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "published": "2026-12-10T19:30:00-05:00",
+      "keywords": [
+        "AI",
+        "Go",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:17.668964"
+    },
+    {
+      "source": "theverge",
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind B",
+      "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "published": "2026-12-10T17:01:48-05:00",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:17.668994"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+      "summary": "Article URL: https://seg6.space/underlay/\nComments URL: https://news.ycombinator.com/item?id=50848651\nPoints: 3\n# Comments: 0",
+      "link": "https://seg6.space/underlay/",
+      "published": "Fri, 11 Dec 2026 04:39:47 +0000",
+      "keywords": [
+        "Linux",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-11T05:06:19.123599"
+    },
+    {
+      "source": "hackernews",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 208\n# Comments: 87",
+      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "published": "Fri, 11 Dec 2026 02:39:54 +0000",
+      "keywords": [
+        "AI",
+        "Go",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.123633"
+    },
+    {
+      "source": "hackernews",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/\nComments URL: https://news.ycombinator.com/item?id=50847451\nPoints: 91\n# Comments: 62",
+      "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "published": "Fri, 11 Dec 2026 01:42:06 +0000",
+      "keywords": [
+        "AI",
+        "Anthropic",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.123661"
+    },
+    {
+      "source": "hackernews",
+      "title": "A Show HN with 2 points and no comments got 60 cold emails",
+      "summary": "Article URL: https://eskibars.github.io/eskibars/HN-50694644/\nComments URL: https://news.ycombinator.com/item?id=50847154\nPoints: 75\n# Comments: 43",
+      "link": "https://eskibars.github.io/eskibars/HN-50694644/",
+      "published": "Fri, 11 Dec 2026 01:00:30 +0000",
+      "keywords": [
+        "AI",
+        "Go",
+        "Git",
+        "GitHub",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.123687"
+    },
+    {
+      "source": "hackernews",
+      "title": "Artex: AI autonomous penetration testing system",
+      "summary": "Article URL: https://github.com/BaaRai/ARTEX\nComments URL: https://news.ycombinator.com/item?id=50846892\nPoints: 74\n# Comments: 26",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "published": "Fri, 11 Dec 2026 00:31:36 +0000",
+      "keywords": [
+        "AI",
+        "Git",
+        "GitHub",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.123726"
+    },
+    {
+      "source": "arstechnica",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "published": "Thu, 10 Dec 2026 22:31:22 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-11T05:06:19.281607"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "published": "Thu, 10 Dec 2026 21:02:53 +0000",
+      "keywords": [
+        "Hack",
+        "Vulnerability",
+        "Windows"
+      ],
+      "category": "Security",
+      "crawled_at": "2026-12-11T05:06:19.281639"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "published": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "keywords": [
+        "AI",
+        "Amazon",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.281667"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "published": "Thu, 10 Dec 2026 19:06:48 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.281691"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+      "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "published": "Thu, 10 Dec 2026 18:41:42 +0000",
+      "keywords": [
+        "AI",
+        "Go",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.281731"
+    },
+    {
+      "source": "wired",
+      "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+      "summary": "The single biggest video game ever took home the industry's top prize. What a shock.",
+      "link": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
+      "published": "Fri, 11 Dec 2026 04:42:52 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-11T05:06:19.400256"
+    },
+    {
+      "source": "wired",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "published": "Fri, 11 Dec 2026 00:00:13 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.400294"
+    },
+    {
+      "source": "wired",
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "published": "Thu, 10 Dec 2026 23:21:20 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.400329"
+    },
+    {
+      "source": "wired",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "published": "Thu, 10 Dec 2026 20:31:32 +0000",
+      "keywords": [
+        "AI",
+        "API"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.400359"
+    },
+    {
+      "source": "wired",
+      "title": "Is Nvidia Too Big to Fail?",
+      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+      "published": "Thu, 10 Dec 2026 19:58:19 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-11T05:06:19.400387"
     }
   ]
 }
