@@ -1,324 +1,334 @@
 {
-  "last_updated": "2026-12-14T02:51:02.967338",
+  "last_updated": "2026-12-14T23:48:37.953956",
   "news_count": 25,
   "news": [
     {
       "source": "techcrunch",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "published": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "published": "Mon, 14 Dec 2026 23:13:28 +0000",
       "keywords": [
+        "AI",
+        "Go",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-14T23:48:37.419489"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "published": "Mon, 14 Dec 2026 20:41:52 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-14T23:48:37.419520"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "published": "Mon, 14 Dec 2026 19:38:11 +0000",
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-14T23:48:37.419551"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "published": "Mon, 14 Dec 2026 19:32:28 +0000",
+      "keywords": [
+        "AI",
         "Apple",
-        "iPhone",
         "AR"
       ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-14T02:51:02.111995"
+      "category": "AI/ML",
+      "crawled_at": "2026-12-14T23:48:37.419582"
     },
     {
       "source": "techcrunch",
-      "title": "The best apps to make new friends right now",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "published": "Sun, 13 Dec 2026 20:00:00 +0000",
-      "keywords": [],
-      "category": "Mobile",
-      "crawled_at": "2026-12-14T02:51:02.112034"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "published": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "published": "Mon, 14 Dec 2026 19:20:57 +0000",
       "keywords": [
         "AI",
-        "Anthropic",
-        "Claude"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.112066"
-    },
-    {
-      "source": "techcrunch",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "published": "Sun, 13 Dec 2026 18:46:34 +0000",
-      "keywords": [
+        "Go",
         "Startup",
+        "Database",
         "AR"
       ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-14T02:51:02.112107"
+      "category": "AI/ML",
+      "crawled_at": "2026-12-14T23:48:37.419606"
     },
     {
-      "source": "techcrunch",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "published": "Sun, 13 Dec 2026 17:05:00 +0000",
+      "source": "theverge",
+      "title": "States sue to block rule that would allow sports betting on prediction markets",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others cla",
+      "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "published": "2026-12-14T18:29:12-05:00",
+      "keywords": [
+        "AI",
+        "AWS",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-14T23:48:37.475784"
+    },
+    {
+      "source": "theverge",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and ",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "published": "2026-12-14T17:00:00-05:00",
       "keywords": [
         "AI",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.112136"
+      "crawled_at": "2026-12-14T23:48:37.475832"
     },
     {
       "source": "theverge",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to ta",
-      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "published": "2026-12-13T14:43:13-05:00",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden adm",
+      "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "published": "2026-12-14T15:48:44-05:00",
       "keywords": [
-        "REST",
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.209788"
+      "crawled_at": "2026-12-14T23:48:37.475883"
     },
     {
       "source": "theverge",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch ",
-      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "published": "2026-12-13T10:34:23-05:00",
+      "title": "One label is about to change how you shop online",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see o",
+      "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "published": "2026-12-14T14:41:50-05:00",
+      "keywords": [
+        "AWS",
+        "Hack",
+        "Amazon",
+        "Git",
+        "AR"
+      ],
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-14T23:48:37.475919"
+    },
+    {
+      "source": "theverge",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click ",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "published": "2026-12-14T14:00:00-05:00",
       "keywords": [
         "AI",
-        "Git"
+        "ChatGPT",
+        "GPT",
+        "OpenAI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.209843"
-    },
-    {
-      "source": "theverge",
-      "title": "My favorite albums of 2026",
-      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely ",
-      "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "published": "2026-12-13T10:30:00-05:00",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.209898"
-    },
-    {
-      "source": "theverge",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA ",
-      "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "published": "2026-12-13T10:28:44-05:00",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.209945"
-    },
-    {
-      "source": "theverge",
-      "title": "Boox’s Picco takes the tiny e-reader crown",
-      "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on re",
-      "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-      "published": "2026-12-13T10:00:00-05:00",
-      "keywords": [
-        "Android",
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-14T02:51:02.209997"
+      "crawled_at": "2026-12-14T23:48:37.475949"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: A robot that physically operate an iPhone",
-      "summary": "Article URL: https://github.com/physiclaw/PhysiClaw\nComments URL: https://news.ycombinator.com/item?id=50884028\nPoints: 3\n# Comments: 0",
-      "link": "https://github.com/physiclaw/PhysiClaw",
-      "published": "Mon, 14 Dec 2026 01:54:29 +0000",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/\nComments URL: https://news.ycombinator.com/item?id=50897197\nPoints: 67\n# Comments: 8",
+      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "published": "Mon, 14 Dec 2026 21:12:33 +0000",
       "keywords": [
-        "iPhone",
+        "Go",
+        "Git",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-14T23:48:37.729491"
+    },
+    {
+      "source": "hackernews",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "summary": "Article URL: https://github.com/ds-kimi/keytremor\nComments URL: https://news.ycombinator.com/item?id=50896804\nPoints: 118\n# Comments: 41",
+      "link": "https://github.com/ds-kimi/keytremor",
+      "published": "Mon, 14 Dec 2026 20:43:21 +0000",
+      "keywords": [
         "Git",
         "GitHub",
         "AR"
       ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-14T02:51:02.665019"
+      "category": "Tech News",
+      "crawled_at": "2026-12-14T23:48:37.729533"
     },
     {
       "source": "hackernews",
-      "title": "Young viewers are rapidly losing interest in AI-made content",
-      "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\nComments URL: https://news.ycombinator.com/item?id=50883914\nPoints: 23\n# Comments: 21",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "published": "Mon, 14 Dec 2026 01:37:28 +0000",
+      "title": "Ant Colony Simulation",
+      "summary": "Article URL: https://antcolonysimulation.com/\nComments URL: https://news.ycombinator.com/item?id=50896194\nPoints: 77\n# Comments: 22",
+      "link": "https://antcolonysimulation.com/",
+      "published": "Mon, 14 Dec 2026 20:04:48 +0000",
       "keywords": [
-        "AI",
-        "API",
-        "REST",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.665057"
+      "category": "Tech News",
+      "crawled_at": "2026-12-14T23:48:37.729563"
     },
     {
       "source": "hackernews",
-      "title": "At 17, Hannah Cairo Solved a Major Math Mystery",
-      "summary": "Article URL: https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/\nComments URL: https://news.ycombinator.com/item?id=50883757\nPoints: 15\n# Comments: 2",
-      "link": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
-      "published": "Mon, 14 Dec 2026 01:18:15 +0000",
+      "title": "Technical Review at Oxide",
+      "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801\nComments URL: https://news.ycombinator.com/item?id=50895419\nPoints: 98\n# Comments: 27",
+      "link": "https://rfd.shared.oxide.computer/rfd/0801",
+      "published": "Mon, 14 Dec 2026 19:25:33 +0000",
       "keywords": [
-        "AI",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.665084"
+      "category": "Tech News",
+      "crawled_at": "2026-12-14T23:48:37.729593"
     },
     {
       "source": "hackernews",
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "summary": "Article URL: https://colo.to/vtv.html\nComments URL: https://news.ycombinator.com/item?id=50883499\nPoints: 25\n# Comments: 3",
-      "link": "https://colo.to/vtv.html",
-      "published": "Mon, 14 Dec 2026 00:45:48 +0000",
+      "title": "I got hacked and now treat local security with more care",
+      "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/\nComments URL: https://news.ycombinator.com/item?id=50895210\nPoints: 126\n# Comments: 44",
+      "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "published": "Mon, 14 Dec 2026 19:14:50 +0000",
       "keywords": [
-        "VR",
+        "Go",
+        "Security",
+        "Hack",
         "AR"
       ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.665115"
-    },
-    {
-      "source": "hackernews",
-      "title": "Blood: A memory-safe systems language",
-      "summary": "Article URL: https://blood-lang.org/\nComments URL: https://news.ycombinator.com/item?id=50883381\nPoints: 13\n# Comments: 10",
-      "link": "https://blood-lang.org/",
-      "published": "Mon, 14 Dec 2026 00:34:02 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.665144"
+      "category": "Security",
+      "crawled_at": "2026-12-14T23:48:37.729625"
     },
     {
       "source": "arstechnica",
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "published": "Sun, 13 Dec 2026 12:05:14 +0000",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "published": "Mon, 14 Dec 2026 21:38:06 +0000",
       "keywords": [
-        "AR"
+        "Windows"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.821558"
+      "crawled_at": "2026-12-14T23:48:37.841672"
     },
     {
       "source": "arstechnica",
-      "title": "For sale: Custom space program, ready to launch",
-      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-      "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "published": "Sat, 12 Dec 2026 12:11:14 +0000",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.821592"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "summary": "95,000 pages: A transcription odyssey.",
-      "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "published": "Sat, 12 Dec 2026 11:00:57 +0000",
-      "keywords": [
-        "Git",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.821618"
-    },
-    {
-      "source": "arstechnica",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "published": "Fri, 11 Dec 2026 22:44:19 +0000",
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "summary": "\"The booster is meant to land with tiny residuals.\"",
+      "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "published": "Mon, 14 Dec 2026 21:28:02 +0000",
       "keywords": [
         "AI",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.821639"
+      "crawled_at": "2026-12-14T23:48:37.841718"
     },
     {
       "source": "arstechnica",
-      "title": "Discord is ditching Electron for a new Rust-based client",
-      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-      "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "published": "Fri, 11 Dec 2026 22:24:07 +0000",
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "published": "Mon, 14 Dec 2026 21:18:21 +0000",
       "keywords": [
-        "Rust"
+        "Apple"
       ],
       "category": "Programming",
-      "crawled_at": "2026-12-14T02:51:02.821660"
+      "crawled_at": "2026-12-14T23:48:37.841776"
     },
     {
-      "source": "wired",
-      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
-      "link": "https://www.wired.com/review/rocco-essential-fridge/",
-      "published": "Sun, 13 Dec 2026 12:04:00 +0000",
+      "source": "arstechnica",
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "published": "Mon, 14 Dec 2026 21:00:25 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.967126"
+      "crawled_at": "2026-12-14T23:48:37.841833"
     },
     {
-      "source": "wired",
-      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-      "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
-      "link": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
-      "published": "Sun, 13 Dec 2026 12:00:00 +0000",
-      "keywords": [
-        "AR"
-      ],
+      "source": "arstechnica",
+      "title": "The looming shortage of astronaut transportation is no longer theoretical",
+      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
+      "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "published": "Mon, 14 Dec 2026 20:12:41 +0000",
+      "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-14T02:51:02.967172"
+      "crawled_at": "2026-12-14T23:48:37.841879"
     },
     {
       "source": "wired",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "published": "Sun, 13 Dec 2026 11:30:00 +0000",
+      "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast Food Chains Use It",
+      "summary": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
+      "link": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+      "published": "Mon, 14 Dec 2026 23:36:08 +0000",
       "keywords": [
         "AI",
-        "Go",
-        "Google",
+        "REST",
+        "IPO",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.967205"
+      "crawled_at": "2026-12-14T23:48:37.953748"
     },
     {
       "source": "wired",
-      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
-      "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
-      "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
-      "published": "Sun, 13 Dec 2026 10:45:00 +0000",
+      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+      "summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
+      "link": "https://www.wired.com/review/tru-tone-christmas-lights/",
+      "published": "Mon, 14 Dec 2026 18:32:41 +0000",
+      "keywords": [
+        "Windows",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-14T23:48:37.953789"
+    },
+    {
+      "source": "wired",
+      "title": "The 8 Best Movies to Stream Right Now (December 2026)",
+      "summary": "Ray Gunn, Junk Head, and Klaus are among the films deserving of your eyeballs this month.",
+      "link": "https://www.wired.com/story/the-8-best-movies-to-stream-in-december/",
+      "published": "Mon, 14 Dec 2026 18:18:03 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-14T23:48:37.953816"
+    },
+    {
+      "source": "wired",
+      "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
+      "summary": "The internet is losing its mind over a blue 5-gallon pail. The inventor spoke to WIRED about how his MultiPail became “Bucket 2.”",
+      "link": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+      "published": "Mon, 14 Dec 2026 18:03:33 +0000",
       "keywords": [
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.967229"
+      "crawled_at": "2026-12-14T23:48:37.953844"
     },
     {
       "source": "wired",
-      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-      "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
-      "link": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
-      "published": "Sun, 13 Dec 2026 10:00:00 +0000",
-      "keywords": [
-        "AI"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-14T02:51:02.967260"
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "summary": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also push companies to scan encrypted files.",
+      "link": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "published": "Mon, 14 Dec 2026 17:55:49 +0000",
+      "keywords": [],
+      "category": "Tech News",
+      "crawled_at": "2026-12-14T23:48:37.953877"
     }
   ]
 }
