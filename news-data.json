@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T02:59:11.247292",
+  "last_updated": "2026-12-19T11:12:02.263643",
   "news_count": 25,
   "news": [
     {
@@ -16,7 +16,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:07.502630"
+      "crawled_at": "2026-12-19T11:12:01.448988"
     },
     {
       "source": "techcrunch",
@@ -28,7 +28,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-19T02:59:07.502661"
+      "crawled_at": "2026-12-19T11:12:01.449032"
     },
     {
       "source": "techcrunch",
@@ -43,7 +43,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:07.502685"
+      "crawled_at": "2026-12-19T11:12:01.449066"
     },
     {
       "source": "techcrunch",
@@ -55,7 +55,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-19T02:59:07.502712"
+      "crawled_at": "2026-12-19T11:12:01.449106"
     },
     {
       "source": "techcrunch",
@@ -71,7 +71,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:07.502730"
+      "crawled_at": "2026-12-19T11:12:01.449131"
     },
     {
       "source": "theverge",
@@ -87,7 +87,7 @@
         "AR"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-19T02:59:07.650494"
+      "crawled_at": "2026-12-19T11:12:01.512887"
     },
     {
       "source": "theverge",
@@ -103,7 +103,7 @@
         "Windows"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:07.650537"
+      "crawled_at": "2026-12-19T11:12:01.512938"
     },
     {
       "source": "theverge",
@@ -119,7 +119,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:07.650566"
+      "crawled_at": "2026-12-19T11:12:01.512976"
     },
     {
       "source": "theverge",
@@ -131,7 +131,7 @@
         "AR"
       ],
       "category": "Programming",
-      "crawled_at": "2026-12-19T02:59:07.650599"
+      "crawled_at": "2026-12-19T11:12:01.513026"
     },
     {
       "source": "theverge",
@@ -144,73 +144,74 @@
         "AR"
       ],
       "category": "Programming",
-      "crawled_at": "2026-12-19T02:59:07.650630"
+      "crawled_at": "2026-12-19T11:12:01.513069"
     },
     {
       "source": "hackernews",
-      "title": "Expanding our safeguards on AI research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 59\n# Comments: 37",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "published": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
+      "link": "https://news.ycombinator.com/item?id=50962809",
+      "published": "Sat, 19 Dec 2026 08:04:59 +0000",
       "keywords": [
         "AI",
-        "Anthropic",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:10.982003"
+      "crawled_at": "2026-12-19T11:12:01.944505"
     },
     {
       "source": "hackernews",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 44\n# Comments: 19",
-      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "published": "Sat, 19 Dec 2026 01:31:44 +0000",
-      "keywords": [
-        "Linux",
-        "AR"
-      ],
-      "category": "Security",
-      "crawled_at": "2026-12-19T02:59:10.982031"
-    },
-    {
-      "source": "hackernews",
-      "title": "Muse Video 2",
-      "summary": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 46\n# Comments: 27",
-      "link": "https://dev.meta.ai/models/muse-video",
-      "published": "Sat, 19 Dec 2026 01:23:13 +0000",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and po",
+      "link": "https://mlnews.fyi/",
+      "published": "Sat, 19 Dec 2026 07:25:36 +0000",
       "keywords": [
         "AI",
-        "Meta",
+        "Machine Learning",
+        "REST",
+        "Hack",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:10.982049"
+      "crawled_at": "2026-12-19T11:12:01.944626"
     },
     {
       "source": "hackernews",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 288\n# Comments: 70",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "published": "Fri, 18 Dec 2026 23:17:24 +0000",
-      "keywords": [
-        "Anthropic",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-19T02:59:10.982073"
-    },
-    {
-      "source": "hackernews",
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "summary": "Article URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 20\n# Comments: 2",
-      "link": "https://arxiv.org/abs/2612.14168",
-      "published": "Fri, 18 Dec 2026 23:14:46 +0000",
+      "title": "Discord: Enabling Project Phoenix",
+      "summary": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/\nComments URL: https://news.ycombinator.com/item?id=50962124\nPoints: 22\n# Comments: 19",
+      "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+      "published": "Sat, 19 Dec 2026 06:16:28 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-19T02:59:10.982097"
+      "crawled_at": "2026-12-19T11:12:01.944665"
+    },
+    {
+      "source": "hackernews",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites\nComments URL: https://news.ycombinator.com/item?id=50961743\nPoints: 285\n# Comments: 140",
+      "link": "https://opendingo.com/research/2026-11-popular-websites",
+      "published": "Sat, 19 Dec 2026 05:17:10 +0000",
+      "keywords": [
+        "Go",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T11:12:01.944710"
+    },
+    {
+      "source": "hackernews",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\nComments URL: https://news.ycombinator.com/item?id=50961089\nPoints: 95\n# Comments: 8",
+      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "published": "Sat, 19 Dec 2026 03:32:27 +0000",
+      "keywords": [
+        "Git",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T11:12:01.944746"
     },
     {
       "source": "arstechnica",
@@ -223,7 +224,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:11.106368"
+      "crawled_at": "2026-12-19T11:12:02.116931"
     },
     {
       "source": "arstechnica",
@@ -236,7 +237,7 @@
         "AR"
       ],
       "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-19T02:59:11.106397"
+      "crawled_at": "2026-12-19T11:12:02.116973"
     },
     {
       "source": "arstechnica",
@@ -251,7 +252,7 @@
         "AR"
       ],
       "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-19T02:59:11.106419"
+      "crawled_at": "2026-12-19T11:12:02.117003"
     },
     {
       "source": "arstechnica",
@@ -264,7 +265,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:11.106436"
+      "crawled_at": "2026-12-19T11:12:02.117027"
     },
     {
       "source": "arstechnica",
@@ -279,71 +280,70 @@
         "AR"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-19T02:59:11.106454"
+      "crawled_at": "2026-12-19T11:12:02.117052"
     },
     {
       "source": "wired",
-      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-      "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
-      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-      "published": "Fri, 18 Dec 2026 23:41:56 +0000",
+      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+      "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
+      "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+      "published": "Sat, 19 Dec 2026 11:00:00 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-19T02:59:11.247138"
+      "crawled_at": "2026-12-19T11:12:02.263424"
     },
     {
       "source": "wired",
-      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
-      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-      "published": "Fri, 18 Dec 2026 22:30:00 +0000",
-      "keywords": [
-        "Android",
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-19T02:59:11.247168"
-    },
-    {
-      "source": "wired",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "published": "Sat, 19 Dec 2026 11:00:00 +0000",
       "keywords": [
         "AI",
-        "Go",
-        "Security",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:11.247188"
+      "crawled_at": "2026-12-19T11:12:02.263467"
     },
     {
       "source": "wired",
-      "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
-      "summary": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
-      "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
-      "published": "Fri, 18 Dec 2026 14:34:03 +0000",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-19T02:59:11.247219"
-    },
-    {
-      "source": "wired",
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "published": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+      "summary": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
+      "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+      "published": "Sat, 19 Dec 2026 10:00:00 +0000",
       "keywords": [
         "AI",
-        "Go",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T02:59:11.247243"
+      "crawled_at": "2026-12-19T11:12:02.263500"
+    },
+    {
+      "source": "wired",
+      "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+      "summary": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
+      "link": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+      "published": "Sat, 19 Dec 2026 10:00:00 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T11:12:02.263528"
+    },
+    {
+      "source": "wired",
+      "title": "Vevor Coupon Codes & Discounts for January 2027",
+      "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
+      "link": "https://www.wired.com/story/vevor-promo-code/",
+      "published": "Sat, 19 Dec 2026 06:00:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Programming",
+      "crawled_at": "2026-12-19T11:12:02.263554"
     }
   ]
 }
