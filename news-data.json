@@ -1,75 +1,125 @@
 {
-  "last_updated": "2026-12-18T21:24:18.199415",
+  "last_updated": "2026-12-19T02:59:11.247292",
   "news_count": 25,
   "news": [
     {
       "source": "techcrunch",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "published": "Sat, 19 Dec 2026 02:45:00 +0000",
       "keywords": [
         "AI",
-        "Anthropic",
-        "REST",
+        "Go",
+        "Security",
+        "Cybersecurity",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:16.728197"
+      "crawled_at": "2026-12-19T02:59:07.502630"
     },
     {
       "source": "techcrunch",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "published": "Fri, 18 Dec 2026 19:29:10 +0000",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "summary": "The dire wolf story is coming apart.",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "published": "Sat, 19 Dec 2026 01:10:18 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-18T21:24:16.728258"
+      "crawled_at": "2026-12-19T02:59:07.502661"
     },
     {
       "source": "techcrunch",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "published": "Fri, 18 Dec 2026 17:04:15 +0000",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "Fri, 18 Dec 2026 23:43:27 +0000",
       "keywords": [
+        "AI",
         "Security",
+        "Cybersecurity",
         "AR"
       ],
-      "category": "Security",
-      "crawled_at": "2026-12-18T21:24:16.728300"
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T02:59:07.502685"
     },
     {
       "source": "techcrunch",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "published": "Fri, 18 Dec 2026 22:30:13 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T02:59:07.502712"
+    },
+    {
+      "source": "techcrunch",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "keywords": [
+        "AI",
+        "Go",
+        "Google",
+        "Git",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T02:59:07.502730"
+    },
+    {
+      "source": "theverge",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "published": "2026-12-18T18:47:42-05:00",
+      "keywords": [
+        "Go",
+        "Google",
+        "Android",
+        "Linux",
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-19T02:59:07.650494"
+    },
+    {
+      "source": "theverge",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T18:04:08-05:00",
       "keywords": [
         "AI",
         "ChatGPT",
         "GPT",
         "OpenAI",
-        "AR"
+        "Windows"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:16.728324"
+      "crawled_at": "2026-12-19T02:59:07.650537"
     },
     {
-      "source": "techcrunch",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "source": "theverge",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" say",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published": "2026-12-18T17:37:33-05:00",
       "keywords": [
         "AI",
+        "Rust",
+        "Go",
+        "Startup",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:16.728354"
+      "crawled_at": "2026-12-19T02:59:07.650566"
     },
     {
       "source": "theverge",
@@ -81,7 +131,7 @@
         "AR"
       ],
       "category": "Programming",
-      "crawled_at": "2026-12-18T21:24:16.793803"
+      "crawled_at": "2026-12-19T02:59:07.650599"
     },
     {
       "source": "theverge",
@@ -94,113 +144,114 @@
         "AR"
       ],
       "category": "Programming",
-      "crawled_at": "2026-12-18T21:24:16.793859"
+      "crawled_at": "2026-12-19T02:59:07.650630"
     },
     {
-      "source": "theverge",
-      "title": "007 First Light is getting a sequel",
-      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about",
-      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "published": "2026-12-18T10:18:04-05:00",
+      "source": "hackernews",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 59\n# Comments: 37",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "keywords": [
+        "AI",
+        "Anthropic",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T02:59:10.982003"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 44\n# Comments: 19",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "published": "Sat, 19 Dec 2026 01:31:44 +0000",
+      "keywords": [
+        "Linux",
+        "AR"
+      ],
+      "category": "Security",
+      "crawled_at": "2026-12-19T02:59:10.982031"
+    },
+    {
+      "source": "hackernews",
+      "title": "Muse Video 2",
+      "summary": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 46\n# Comments: 27",
+      "link": "https://dev.meta.ai/models/muse-video",
+      "published": "Sat, 19 Dec 2026 01:23:13 +0000",
+      "keywords": [
+        "AI",
+        "Meta",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T02:59:10.982049"
+    },
+    {
+      "source": "hackernews",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 288\n# Comments: 70",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "published": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "keywords": [
+        "Anthropic",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T02:59:10.982073"
+    },
+    {
+      "source": "hackernews",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "summary": "Article URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 20\n# Comments: 2",
+      "link": "https://arxiv.org/abs/2612.14168",
+      "published": "Fri, 18 Dec 2026 23:14:46 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T02:59:10.982097"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "published": "Fri, 18 Dec 2026 23:23:02 +0000",
       "keywords": [
         "AI",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:16.793893"
+      "crawled_at": "2026-12-19T02:59:11.106368"
     },
     {
-      "source": "theverge",
-      "title": "The Snap Specs are a disaster",
-      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. [&#82",
-      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "published": "2026-12-18T09:39:32-05:00",
+      "source": "arstechnica",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "published": "Fri, 18 Dec 2026 22:55:08 +0000",
       "keywords": [
-        "Go",
+        "Cloud",
         "AR"
       ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-18T21:24:16.793930"
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-19T02:59:11.106397"
     },
     {
-      "source": "theverge",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a",
-      "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "published": "2026-12-18T09:21:39-05:00",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-18T21:24:16.793973"
-    },
-    {
-      "source": "hackernews",
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
-      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\nComments URL: https://news.ycombinator.com/item?id=50957204\nPoints: 6\n# Comments: 0",
-      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "published": "Fri, 18 Dec 2026 20:56:56 +0000",
+      "source": "arstechnica",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published": "Fri, 18 Dec 2026 21:59:31 +0000",
       "keywords": [
-        "Git",
-        "GitHub",
-        "AR"
-      ],
-      "category": "Security",
-      "crawled_at": "2026-12-18T21:24:17.947332"
-    },
-    {
-      "source": "hackernews",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936\nComments URL: https://news.ycombinator.com/item?id=50956920\nPoints: 92\n# Comments: 60",
-      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "published": "Fri, 18 Dec 2026 20:30:37 +0000",
-      "keywords": [
-        "AI",
         "Go",
+        "AWS",
         "Google",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:17.947369"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "summary": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 48\n# Comments: 14",
-      "link": "https://github.com/V3sr/chonk.cpp",
-      "published": "Fri, 18 Dec 2026 19:57:18 +0000",
-      "keywords": [
-        "Git",
-        "GitHub",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-18T21:24:17.947403"
-    },
-    {
-      "source": "hackernews",
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive\nComments URL: https://news.ycombinator.com/item?id=50955630\nPoints: 115\n# Comments: 20",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "published": "Fri, 18 Dec 2026 18:48:12 +0000",
-      "keywords": [
-        "AI",
-        "Go",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:17.947440"
-    },
-    {
-      "source": "hackernews",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims\nComments URL: https://news.ycombinator.com/item?id=50955223\nPoints: 199\n# Comments: 42",
-      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "published": "Fri, 18 Dec 2026 18:20:59 +0000",
-      "keywords": [
-        "Hack",
-        "AR"
-      ],
-      "category": "Security",
-      "crawled_at": "2026-12-18T21:24:17.947474"
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-19T02:59:11.106419"
     },
     {
       "source": "arstechnica",
@@ -213,7 +264,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:18.111272"
+      "crawled_at": "2026-12-19T02:59:11.106436"
     },
     {
       "source": "arstechnica",
@@ -228,41 +279,32 @@
         "AR"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-18T21:24:18.111308"
+      "crawled_at": "2026-12-19T02:59:11.106454"
     },
     {
-      "source": "arstechnica",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "published": "Fri, 18 Dec 2026 19:40:03 +0000",
-      "keywords": [
-        "React"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-18T21:24:18.111337"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "published": "Fri, 18 Dec 2026 18:41:54 +0000",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-18T21:24:18.111375"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "published": "Fri, 18 Dec 2026 17:59:32 +0000",
+      "source": "wired",
+      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "published": "Fri, 18 Dec 2026 23:41:56 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-18T21:24:18.111403"
+      "crawled_at": "2026-12-19T02:59:11.247138"
+    },
+    {
+      "source": "wired",
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+      "published": "Fri, 18 Dec 2026 22:30:00 +0000",
+      "keywords": [
+        "Android",
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-19T02:59:11.247168"
     },
     {
       "source": "wired",
@@ -277,7 +319,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:18.199080"
+      "crawled_at": "2026-12-19T02:59:11.247188"
     },
     {
       "source": "wired",
@@ -287,7 +329,7 @@
       "published": "Fri, 18 Dec 2026 14:34:03 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-18T21:24:18.199117"
+      "crawled_at": "2026-12-19T02:59:11.247219"
     },
     {
       "source": "wired",
@@ -301,31 +343,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-18T21:24:18.199161"
-    },
-    {
-      "source": "wired",
-      "title": "The Best Internet and Cell Phone Bundles (2026)",
-      "summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
-      "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-      "published": "Fri, 18 Dec 2026 11:30:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-18T21:24:18.199198"
-    },
-    {
-      "source": "wired",
-      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-      "summary": "Sand and water have more in common than you may think.",
-      "link": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-      "published": "Fri, 18 Dec 2026 11:30:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-18T21:24:18.199232"
+      "crawled_at": "2026-12-19T02:59:11.247243"
     }
   ]
 }
