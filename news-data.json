@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T11:12:02.263643",
+  "last_updated": "2026-12-19T16:12:47.597308",
   "news_count": 25,
   "news": [
     {
@@ -16,7 +16,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:01.448988"
+      "crawled_at": "2026-12-19T16:12:46.681104"
     },
     {
       "source": "techcrunch",
@@ -28,7 +28,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-19T11:12:01.449032"
+      "crawled_at": "2026-12-19T16:12:46.681145"
     },
     {
       "source": "techcrunch",
@@ -43,7 +43,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:01.449066"
+      "crawled_at": "2026-12-19T16:12:46.681179"
     },
     {
       "source": "techcrunch",
@@ -55,7 +55,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-19T11:12:01.449106"
+      "crawled_at": "2026-12-19T16:12:46.681218"
     },
     {
       "source": "techcrunch",
@@ -71,80 +71,125 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:01.449131"
+      "crawled_at": "2026-12-19T16:12:46.681243"
     },
     {
       "source": "theverge",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
-      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "published": "2026-12-18T18:47:42-05:00",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "published": "2026-12-19T10:00:00-05:00",
       "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T16:12:46.851293"
+    },
+    {
+      "source": "theverge",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T10:00:00-05:00",
+      "keywords": [
+        "AI",
         "Go",
-        "Google",
-        "Android",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T16:12:46.851333"
+    },
+    {
+      "source": "theverge",
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T09:00:00-05:00",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T16:12:46.851370"
+    },
+    {
+      "source": "theverge",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in t",
+      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "published": "2026-12-19T09:00:00-05:00",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T16:12:46.851417"
+    },
+    {
+      "source": "theverge",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published": "2026-12-19T08:00:00-05:00",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T16:12:46.851448"
+    },
+    {
+      "source": "hackernews",
+      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+      "summary": "Article URL: https://m.slashdot.org/story/459730\nComments URL: https://news.ycombinator.com/item?id=50965782\nPoints: 16\n# Comments: 5",
+      "link": "https://m.slashdot.org/story/459730",
+      "published": "Sat, 19 Dec 2026 15:15:45 +0000",
+      "keywords": [
         "Linux",
         "AR"
       ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-19T11:12:01.512887"
+      "category": "Security",
+      "crawled_at": "2026-12-19T16:12:47.246913"
     },
     {
-      "source": "theverge",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published": "2026-12-18T18:04:08-05:00",
+      "source": "hackernews",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 282\n# Comments: 81",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "published": "Sat, 19 Dec 2026 14:06:24 +0000",
+      "keywords": [
+        "Anthropic",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T16:12:47.246955"
+    },
+    {
+      "source": "hackernews",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\nComments URL: https://news.ycombinator.com/item?id=50964854\nPoints: 97\n# Comments: 81",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "published": "Sat, 19 Dec 2026 13:39:22 +0000",
       "keywords": [
         "AI",
-        "ChatGPT",
-        "GPT",
         "OpenAI",
-        "Windows"
+        "Anthropic",
+        "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:01.512938"
+      "crawled_at": "2026-12-19T16:12:47.246986"
     },
     {
-      "source": "theverge",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" say",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "published": "2026-12-18T17:37:33-05:00",
+      "source": "hackernews",
+      "title": "The Wastefulness of Tech",
+      "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\nComments URL: https://news.ycombinator.com/item?id=50964784\nPoints: 217\n# Comments: 130",
+      "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "published": "Sat, 19 Dec 2026 13:30:02 +0000",
       "keywords": [
         "AI",
-        "Rust",
-        "Go",
-        "Startup",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:01.512976"
-    },
-    {
-      "source": "theverge",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo",
-      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "published": "2026-12-18T14:01:12-05:00",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-19T11:12:01.513026"
-    },
-    {
-      "source": "theverge",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday",
-      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "published": "2026-12-18T10:21:38-05:00",
-      "keywords": [
-        "Amazon",
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-19T11:12:01.513069"
+      "crawled_at": "2026-12-19T16:12:47.247011"
     },
     {
       "source": "hackernews",
@@ -157,61 +202,19 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:01.944505"
+      "crawled_at": "2026-12-19T16:12:47.247075"
     },
     {
-      "source": "hackernews",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and po",
-      "link": "https://mlnews.fyi/",
-      "published": "Sat, 19 Dec 2026 07:25:36 +0000",
+      "source": "arstechnica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "published": "Sat, 19 Dec 2026 12:15:32 +0000",
       "keywords": [
-        "AI",
-        "Machine Learning",
-        "REST",
-        "Hack",
-        "AR"
+        "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:01.944626"
-    },
-    {
-      "source": "hackernews",
-      "title": "Discord: Enabling Project Phoenix",
-      "summary": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/\nComments URL: https://news.ycombinator.com/item?id=50962124\nPoints: 22\n# Comments: 19",
-      "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-      "published": "Sat, 19 Dec 2026 06:16:28 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-19T11:12:01.944665"
-    },
-    {
-      "source": "hackernews",
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites\nComments URL: https://news.ycombinator.com/item?id=50961743\nPoints: 285\n# Comments: 140",
-      "link": "https://opendingo.com/research/2026-11-popular-websites",
-      "published": "Sat, 19 Dec 2026 05:17:10 +0000",
-      "keywords": [
-        "Go",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-19T11:12:01.944710"
-    },
-    {
-      "source": "hackernews",
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\nComments URL: https://news.ycombinator.com/item?id=50961089\nPoints: 95\n# Comments: 8",
-      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "published": "Sat, 19 Dec 2026 03:32:27 +0000",
-      "keywords": [
-        "Git",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-19T11:12:01.944746"
+      "crawled_at": "2026-12-19T16:12:47.429822"
     },
     {
       "source": "arstechnica",
@@ -224,7 +227,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:02.116931"
+      "crawled_at": "2026-12-19T16:12:47.429849"
     },
     {
       "source": "arstechnica",
@@ -237,7 +240,7 @@
         "AR"
       ],
       "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-19T11:12:02.116973"
+      "crawled_at": "2026-12-19T16:12:47.429882"
     },
     {
       "source": "arstechnica",
@@ -252,7 +255,7 @@
         "AR"
       ],
       "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-19T11:12:02.117003"
+      "crawled_at": "2026-12-19T16:12:47.429912"
     },
     {
       "source": "arstechnica",
@@ -265,22 +268,59 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:02.117027"
+      "crawled_at": "2026-12-19T16:12:47.429934"
     },
     {
-      "source": "arstechnica",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "published": "Fri, 18 Dec 2026 20:48:59 +0000",
+      "source": "wired",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "published": "Sat, 19 Dec 2026 13:00:00 +0000",
       "keywords": [
-        "Security",
-        "Cybersecurity",
-        "Windows",
+        "AWS",
         "AR"
       ],
-      "category": "Security",
-      "crawled_at": "2026-12-19T11:12:02.117052"
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-19T16:12:47.597103"
+    },
+    {
+      "source": "wired",
+      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+      "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+      "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+      "published": "Sat, 19 Dec 2026 12:30:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-19T16:12:47.597152"
+    },
+    {
+      "source": "wired",
+      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
+      "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+      "published": "Sat, 19 Dec 2026 12:00:00 +0000",
+      "keywords": [
+        "Android",
+        "iOS",
+        "AR",
+        "Gaming"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-19T16:12:47.597182"
+    },
+    {
+      "source": "wired",
+      "title": "Best AT&T Plan (2026): From Value to Elite",
+      "summary": "We explain all the options and highlight the best AT&amp;T plans for different folks.",
+      "link": "https://www.wired.com/story/best-atandt-plan/",
+      "published": "Sat, 19 Dec 2026 11:30:00 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-19T16:12:47.597203"
     },
     {
       "source": "wired",
@@ -292,58 +332,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-19T11:12:02.263424"
-    },
-    {
-      "source": "wired",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "published": "Sat, 19 Dec 2026 11:00:00 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:02.263467"
-    },
-    {
-      "source": "wired",
-      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-      "summary": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
-      "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
-      "published": "Sat, 19 Dec 2026 10:00:00 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:02.263500"
-    },
-    {
-      "source": "wired",
-      "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
-      "summary": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
-      "link": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
-      "published": "Sat, 19 Dec 2026 10:00:00 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-19T11:12:02.263528"
-    },
-    {
-      "source": "wired",
-      "title": "Vevor Coupon Codes & Discounts for January 2027",
-      "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-      "link": "https://www.wired.com/story/vevor-promo-code/",
-      "published": "Sat, 19 Dec 2026 06:00:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-19T11:12:02.263554"
+      "crawled_at": "2026-12-19T16:12:47.597231"
     }
   ]
 }
