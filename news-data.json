@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-20T11:20:35.863240",
+  "last_updated": "2026-12-20T16:29:21.883196",
   "news_count": 25,
   "news": [
+    {
+      "source": "techcrunch",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "keywords": [
+        "AI",
+        "Go",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-20T16:29:17.898811"
+    },
     {
       "source": "techcrunch",
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
@@ -13,7 +27,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:32.014697"
+      "crawled_at": "2026-12-20T16:29:17.898849"
     },
     {
       "source": "techcrunch",
@@ -27,7 +41,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-20T11:20:32.014741"
+      "crawled_at": "2026-12-20T16:29:17.898880"
     },
     {
       "source": "techcrunch",
@@ -42,7 +56,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-20T11:20:32.014766"
+      "crawled_at": "2026-12-20T16:29:17.898901"
     },
     {
       "source": "techcrunch",
@@ -54,17 +68,46 @@
         "AR"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-20T11:20:32.014796"
+      "crawled_at": "2026-12-20T16:29:17.898929"
     },
     {
-      "source": "techcrunch",
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-      "published": "Sat, 19 Dec 2026 17:23:18 +0000",
-      "keywords": [],
+      "source": "theverge",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limite",
+      "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "published": "2026-12-20T09:00:00-05:00",
+      "keywords": [
+        "AR"
+      ],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:32.014828"
+      "crawled_at": "2026-12-20T16:29:18.045620"
+    },
+    {
+      "source": "theverge",
+      "title": "The US is supercharging car dependency",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday of",
+      "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "published": "2026-12-20T08:00:00-05:00",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-20T16:29:18.045670"
+    },
+    {
+      "source": "theverge",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published": "2026-12-20T06:59:15-05:00",
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "API",
+        "REST"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-20T16:29:18.045703"
     },
     {
       "source": "theverge",
@@ -76,7 +119,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:32.218551"
+      "crawled_at": "2026-12-20T16:29:18.045747"
     },
     {
       "source": "theverge",
@@ -88,116 +131,87 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:32.218607"
+      "crawled_at": "2026-12-20T16:29:18.045784"
     },
     {
-      "source": "theverge",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "published": "2026-12-19T10:00:00-05:00",
+      "source": "hackernews",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain\nComments URL: https://news.ycombinator.com/item?id=50977377\nPoints: 30\n# Comments: 2",
+      "link": "https://github.com/hitxueliang/cancel-without-pain",
+      "published": "Sun, 20 Dec 2026 14:40:15 +0000",
       "keywords": [
         "AI",
-        "Go",
+        "Git",
+        "GitHub",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-20T11:20:32.218635"
+      "crawled_at": "2026-12-20T16:29:21.629858"
     },
     {
-      "source": "theverge",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "published": "2026-12-19T09:00:00-05:00",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-20T11:20:32.218667"
-    },
-    {
-      "source": "theverge",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in t",
-      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "published": "2026-12-19T09:00:00-05:00",
+      "source": "hackernews",
+      "title": "What RLHF and human in the loop mean",
+      "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean\nComments URL: https://news.ycombinator.com/item?id=50976694\nPoints: 17\n# Comments: 2",
+      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "published": "Sun, 20 Dec 2026 13:27:42 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:32.218712"
+      "crawled_at": "2026-12-20T16:29:21.629893"
     },
     {
       "source": "hackernews",
-      "title": "Google confirms sign-in requirement for extensive search results",
-      "summary": "Article URL: https://www.androidauthority.com/google-search-account-comment-3747661/\nComments URL: https://news.ycombinator.com/item?id=50975289\nPoints: 22\n# Comments: 2",
-      "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-      "published": "Sun, 20 Dec 2026 10:19:42 +0000",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 750\n# Comments: 343",
+      "link": "https://github.com/LEXUGE/robotic",
+      "published": "Sun, 20 Dec 2026 12:37:23 +0000",
       "keywords": [
-        "Go",
-        "Google",
-        "Android",
+        "Anthropic",
+        "Git",
+        "GitHub",
         "AR"
       ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-20T11:20:35.571443"
+      "category": "Tech News",
+      "crawled_at": "2026-12-20T16:29:21.629920"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser.I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.ioInstead of opening tabs, you",
-      "link": "https://news.ycombinator.com/item?id=50975131",
-      "published": "Sun, 20 Dec 2026 09:50:06 +0000",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\nComments URL: https://news.ycombinator.com/item?id=50975635\nPoints: 342\n# Comments: 192",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "published": "Sun, 20 Dec 2026 11:13:15 +0000",
       "keywords": [
-        "AI",
-        "Rust",
-        "Go",
-        "Apple",
+        "Cloud",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-20T11:20:35.571520"
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-20T16:29:21.629944"
     },
     {
       "source": "hackernews",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers\nComments URL: https://news.ycombinator.com/item?id=50974454\nPoints: 186\n# Comments: 38",
-      "link": "https://colinhacks.com/essays/typescript-content-mappers",
-      "published": "Sun, 20 Dec 2026 07:48:49 +0000",
-      "keywords": [
-        "TypeScript",
-        "API",
-        "Hack",
-        "AR"
-      ],
-      "category": "Programming",
-      "crawled_at": "2026-12-20T11:20:35.571548"
-    },
-    {
-      "source": "hackernews",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\nComments URL: https://news.ycombinator.com/item?id=50973175\nPoints: 70\n# Comments: 11",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "published": "Sun, 20 Dec 2026 03:36:13 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Hardware",
-      "crawled_at": "2026-12-20T11:20:35.571579"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash\nComments URL: https://news.ycombinator.com/item?id=50972876\nPoints: 436\n# Comments: 196",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "published": "Sun, 20 Dec 2026 02:44:21 +0000",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388\nComments URL: https://news.ycombinator.com/item?id=50975457\nPoints: 209\n# Comments: 112",
+      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "published": "Sun, 20 Dec 2026 10:44:11 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:35.571616"
+      "crawled_at": "2026-12-20T16:29:21.629976"
+    },
+    {
+      "source": "arstechnica",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "published": "Sun, 20 Dec 2026 12:05:36 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-20T16:29:21.784783"
     },
     {
       "source": "arstechnica",
@@ -209,7 +223,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:35.700981"
+      "crawled_at": "2026-12-20T16:29:21.784817"
     },
     {
       "source": "arstechnica",
@@ -221,7 +235,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-20T11:20:35.701008"
+      "crawled_at": "2026-12-20T16:29:21.784836"
     },
     {
       "source": "arstechnica",
@@ -234,7 +248,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-20T11:20:35.701028"
+      "crawled_at": "2026-12-20T16:29:21.784854"
     },
     {
       "source": "arstechnica",
@@ -247,22 +261,47 @@
         "AR"
       ],
       "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-20T11:20:35.701056"
+      "crawled_at": "2026-12-20T16:29:21.784877"
     },
     {
-      "source": "arstechnica",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "published": "Fri, 18 Dec 2026 21:59:31 +0000",
+      "source": "wired",
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "summary": "We looked through the best AT&amp;T iPhone deals to help you get your dream Apple smartphone.",
+      "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+      "published": "Sun, 20 Dec 2026 12:30:00 +0000",
       "keywords": [
-        "Go",
-        "AWS",
-        "Google",
+        "Apple",
+        "iPhone",
         "AR"
       ],
-      "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-20T11:20:35.701089"
+      "category": "Mobile",
+      "crawled_at": "2026-12-20T16:29:21.882934"
+    },
+    {
+      "source": "wired",
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "published": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "keywords": [
+        "AI",
+        "Git",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-20T16:29:21.882976"
+    },
+    {
+      "source": "wired",
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+      "published": "Sun, 20 Dec 2026 11:30:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-20T16:29:21.883004"
     },
     {
       "source": "wired",
@@ -274,7 +313,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:35.863004"
+      "crawled_at": "2026-12-20T16:29:21.883031"
     },
     {
       "source": "wired",
@@ -284,48 +323,7 @@
       "published": "Sun, 20 Dec 2026 11:06:00 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:35.863040"
-    },
-    {
-      "source": "wired",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "published": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Go",
-        "iPhone",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-20T11:20:35.863084"
-    },
-    {
-      "source": "wired",
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "published": "Sat, 19 Dec 2026 13:00:00 +0000",
-      "keywords": [
-        "AWS",
-        "AR"
-      ],
-      "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-20T11:20:35.863120"
-    },
-    {
-      "source": "wired",
-      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-      "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
-      "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-      "published": "Sat, 19 Dec 2026 12:30:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-20T11:20:35.863152"
+      "crawled_at": "2026-12-20T16:29:21.883054"
     }
   ]
 }
