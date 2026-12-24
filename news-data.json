@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T22:23:19.420174",
+  "last_updated": "2026-12-24T03:59:39.885892",
   "news_count": 25,
   "news": [
     {
@@ -14,7 +14,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:18.694662"
+      "crawled_at": "2026-12-24T03:59:39.150717"
     },
     {
       "source": "techcrunch",
@@ -28,7 +28,7 @@
         "AR"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-23T22:23:18.694733"
+      "crawled_at": "2026-12-24T03:59:39.150770"
     },
     {
       "source": "techcrunch",
@@ -42,7 +42,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:18.694783"
+      "crawled_at": "2026-12-24T03:59:39.150804"
     },
     {
       "source": "techcrunch",
@@ -56,7 +56,7 @@
         "Security"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:18.694823"
+      "crawled_at": "2026-12-24T03:59:39.150831"
     },
     {
       "source": "techcrunch",
@@ -72,7 +72,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:18.694863"
+      "crawled_at": "2026-12-24T03:59:39.150859"
     },
     {
       "source": "theverge",
@@ -85,7 +85,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:18.849891"
+      "crawled_at": "2026-12-24T03:59:39.266239"
     },
     {
       "source": "theverge",
@@ -97,7 +97,7 @@
         "Tesla"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-23T22:23:18.849967"
+      "crawled_at": "2026-12-24T03:59:39.266301"
     },
     {
       "source": "theverge",
@@ -111,7 +111,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:18.850010"
+      "crawled_at": "2026-12-24T03:59:39.266344"
     },
     {
       "source": "theverge",
@@ -123,7 +123,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-23T22:23:18.850067"
+      "crawled_at": "2026-12-24T03:59:39.266402"
     },
     {
       "source": "theverge",
@@ -137,70 +137,85 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:18.850111"
+      "crawled_at": "2026-12-24T03:59:39.266446"
     },
     {
       "source": "hackernews",
-      "title": "Ironies of Automation [pdf]",
-      "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf\nComments URL: https://news.ycombinator.com/item?id=51029408\nPoints: 7\n# Comments: 1",
-      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "published": "Wed, 23 Dec 2026 21:53:41 +0000",
+      "title": "A Sonnet for Another Machine",
+      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 123\n# Comments: 106",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "published": "Thu, 24 Dec 2026 02:13:48 +0000",
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-24T03:59:39.530967"
+    },
+    {
+      "source": "hackernews",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation. The instance is still being billed.The error is entirely on the Vultr side, we haven't changed anything",
+      "link": "https://news.ycombinator.com/item?id=51031812",
+      "published": "Thu, 24 Dec 2026 01:38:28 +0000",
+      "keywords": [
+        "AI",
+        "Go",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-24T03:59:39.531044"
+    },
+    {
+      "source": "hackernews",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "summary": "Article URL: https://nissestyrelsen.dk/en/index.html\nComments URL: https://news.ycombinator.com/item?id=51031398\nPoints: 15\n# Comments: 4",
+      "link": "https://nissestyrelsen.dk/en/index.html",
+      "published": "Thu, 24 Dec 2026 00:50:46 +0000",
+      "keywords": [
+        "Go",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-24T03:59:39.531084"
+    },
+    {
+      "source": "hackernews",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 298\n# Comments: 176",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "published": "Wed, 23 Dec 2026 23:53:32 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-24T03:59:39.531121"
+    },
+    {
+      "source": "hackernews",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 153\n# Comments: 50",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "published": "Wed, 23 Dec 2026 23:51:07 +0000",
       "keywords": [
         "AI",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:19.142210"
+      "crawled_at": "2026-12-24T03:59:39.531147"
     },
     {
-      "source": "hackernews",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e\nComments URL: https://news.ycombinator.com/item?id=51029028\nPoints: 11\n# Comments: 0",
-      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "published": "Wed, 23 Dec 2026 21:18:15 +0000",
+      "source": "arstechnica",
+      "title": "In Memoriam: Clint Eastwood",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "published": "Wed, 23 Dec 2026 23:10:59 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-23T22:23:19.142284"
-    },
-    {
-      "source": "hackernews",
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/\nComments URL: https://news.ycombinator.com/item?id=51028871\nPoints: 23\n# Comments: 13",
-      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "published": "Wed, 23 Dec 2026 21:04:41 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-23T22:23:19.142344"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic's \"shadow company\" of AI agents",
-      "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/\nComments URL: https://news.ycombinator.com/item?id=51028795\nPoints: 44\n# Comments: 22",
-      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "published": "Wed, 23 Dec 2026 20:58:30 +0000",
-      "keywords": [
-        "AI",
-        "Anthropic",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:19.142388"
-    },
-    {
-      "source": "hackernews",
-      "title": "Paged Out Issue #10 [pdf]",
-      "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf\nComments URL: https://news.ycombinator.com/item?id=51028780\nPoints: 58\n# Comments: 2",
-      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "published": "Wed, 23 Dec 2026 20:57:30 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-23T22:23:19.142436"
+      "crawled_at": "2026-12-24T03:59:39.717137"
     },
     {
       "source": "arstechnica",
@@ -214,7 +229,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:19.271009"
+      "crawled_at": "2026-12-24T03:59:39.717174"
     },
     {
       "source": "arstechnica",
@@ -227,7 +242,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:19.271044"
+      "crawled_at": "2026-12-24T03:59:39.717199"
     },
     {
       "source": "arstechnica",
@@ -240,7 +255,7 @@
         "Go"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:19.271068"
+      "crawled_at": "2026-12-24T03:59:39.717222"
     },
     {
       "source": "arstechnica",
@@ -250,19 +265,7 @@
       "published": "Wed, 23 Dec 2026 17:50:51 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-23T22:23:19.271094"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "published": "Wed, 23 Dec 2026 17:22:03 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Hardware",
-      "crawled_at": "2026-12-23T22:23:19.271130"
+      "crawled_at": "2026-12-24T03:59:39.717248"
     },
     {
       "source": "wired",
@@ -275,7 +278,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:19.419899"
+      "crawled_at": "2026-12-24T03:59:39.885615"
     },
     {
       "source": "wired",
@@ -287,7 +290,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:19.419976"
+      "crawled_at": "2026-12-24T03:59:39.885660"
     },
     {
       "source": "wired",
@@ -299,7 +302,7 @@
         "AR"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-23T22:23:19.420015"
+      "crawled_at": "2026-12-24T03:59:39.885701"
     },
     {
       "source": "wired",
@@ -312,7 +315,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-23T22:23:19.420045"
+      "crawled_at": "2026-12-24T03:59:39.885732"
     },
     {
       "source": "wired",
@@ -324,7 +327,7 @@
         "AR"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-23T22:23:19.420078"
+      "crawled_at": "2026-12-24T03:59:39.885766"
     }
   ]
 }
