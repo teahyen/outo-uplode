@@ -1,78 +1,132 @@
 {
-  "last_updated": "2026-12-24T12:55:24.999510",
+  "last_updated": "2026-12-24T22:18:13.834261",
   "news_count": 25,
   "news": [
     {
       "source": "techcrunch",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "published": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "published": "Thu, 24 Dec 2026 16:38:02 +0000",
       "keywords": [
         "AI",
-        "Go",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:23.619035"
+      "crawled_at": "2026-12-24T22:18:11.139591"
     },
     {
       "source": "techcrunch",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "published": "Wed, 23 Dec 2026 19:27:01 +0000",
-      "keywords": [
-        "Go",
-        "Tesla",
-        "AR"
-      ],
-      "category": "Security",
-      "crawled_at": "2026-12-24T12:55:23.619117"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "Thu, 24 Dec 2026 16:01:28 +0000",
       "keywords": [
         "AI",
-        "Anthropic",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:23.619159"
+      "crawled_at": "2026-12-24T22:18:11.139628"
     },
     {
       "source": "techcrunch",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "published": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "published": "Thu, 24 Dec 2026 15:40:17 +0000",
+      "keywords": [
+        "AWS",
+        "AR"
+      ],
+      "category": "Cloud/DevOps",
+      "crawled_at": "2026-12-24T22:18:11.139662"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "keywords": [
+        "AI",
+        "ChatGPT",
+        "GPT",
+        "Claude",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-24T22:18:11.139688"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "published": "Thu, 24 Dec 2026 13:45:26 +0000",
+      "keywords": [
+        "AI",
+        "Meta",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-24T22:18:11.139719"
+    },
+    {
+      "source": "theverge",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T13:00:00-05:00",
+      "keywords": [
+        "AI",
+        "Windows",
+        "Linux",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-24T22:18:11.267550"
+    },
+    {
+      "source": "theverge",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-tim",
+      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "published": "2026-12-24T10:30:00-05:00",
+      "keywords": [
+        "Amazon",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-24T22:18:11.267643"
+    },
+    {
+      "source": "theverge",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T08:08:03-05:00",
       "keywords": [
         "AI",
         "AWS",
-        "Security"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:23.619196"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "published": "Wed, 23 Dec 2026 16:43:29 +0000",
-      "keywords": [
-        "AI",
-        "Security",
-        "Hack",
-        "Cloud",
+        "Meta",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:23.619232"
+      "crawled_at": "2026-12-24T22:18:11.267690"
+    },
+    {
+      "source": "theverge",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For inst",
+      "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "published": "2026-12-24T08:00:00-05:00",
+      "keywords": [
+        "API",
+        "Git",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-24T22:18:11.267746"
     },
     {
       "source": "theverge",
@@ -86,126 +140,112 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:23.666895"
+      "crawled_at": "2026-12-24T22:18:11.267785"
     },
     {
-      "source": "theverge",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "published": "2026-12-24T07:00:00-05:00",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-24T12:55:23.666947"
-    },
-    {
-      "source": "theverge",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other compan",
-      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "published": "2026-12-24T06:27:03-05:00",
+      "source": "hackernews",
+      "title": "Tell HN: Merry Christmas",
+      "summary": "If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it.What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been caught up quite a bit in the AI news cycle. ",
+      "link": "https://news.ycombinator.com/item?id=51042923",
+      "published": "Thu, 24 Dec 2026 21:21:53 +0000",
       "keywords": [
         "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:23.666993"
-    },
-    {
-      "source": "theverge",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "published": "2026-12-24T05:50:37-05:00",
-      "keywords": [
-        "AI",
-        "OpenAI",
         "REST",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:23.667027"
-    },
-    {
-      "source": "theverge",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devic",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "published": "2026-12-23T16:40:44-05:00",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:23.667084"
+      "crawled_at": "2026-12-24T22:18:13.526977"
     },
     {
       "source": "hackernews",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\nComments URL: https://news.ycombinator.com/item?id=51036267\nPoints: 108\n# Comments: 14",
-      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "published": "Thu, 24 Dec 2026 11:45:46 +0000",
+      "title": "Roc is sans-io",
+      "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/\nComments URL: https://news.ycombinator.com/item?id=51042528\nPoints: 43\n# Comments: 10",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/",
+      "published": "Thu, 24 Dec 2026 20:40:16 +0000",
       "keywords": [
-        "AI",
-        "Meta",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.798331"
-    },
-    {
-      "source": "hackernews",
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\nComments URL: https://news.ycombinator.com/item?id=51036197\nPoints: 139\n# Comments: 40",
-      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "published": "Thu, 24 Dec 2026 11:35:41 +0000",
-      "keywords": [
-        "Meta",
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-24T12:55:24.798384"
+      "crawled_at": "2026-12-24T22:18:13.527018"
     },
     {
       "source": "hackernews",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 169\n# Comments: 112",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "published": "Thu, 24 Dec 2026 11:33:09 +0000",
+      "title": "Oracle's cloud division faces 100-hour weeks,pay complaints and departures",
+      "summary": "Article URL: https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7\nComments URL: https://news.ycombinator.com/item?id=51042275\nPoints: 33\n# Comments: 11",
+      "link": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7",
+      "published": "Thu, 24 Dec 2026 20:18:17 +0000",
       "keywords": [
         "AI",
+        "Cloud",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.798416"
+      "crawled_at": "2026-12-24T22:18:13.527053"
     },
     {
       "source": "hackernews",
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "summary": "Article URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden\nComments URL: https://news.ycombinator.com/item?id=51036136\nPoints: 9\n# Comments: 5",
-      "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-      "published": "Thu, 24 Dec 2026 11:28:35 +0000",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "summary": "Article URL: https://github.com/openai/codex/issues/70477\nComments URL: https://news.ycombinator.com/item?id=51042083\nPoints: 285\n# Comments: 96",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "published": "Thu, 24 Dec 2026 20:02:13 +0000",
       "keywords": [
-        "Meta",
+        "AI",
+        "OpenAI",
+        "Git",
+        "GitHub",
         "AR"
       ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-24T12:55:24.798459"
+      "category": "AI/ML",
+      "crawled_at": "2026-12-24T22:18:13.527082"
     },
     {
       "source": "hackernews",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "summary": "Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/\nComments URL: https://news.ycombinator.com/item?id=51036098\nPoints: 90\n# Comments: 53",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "published": "Thu, 24 Dec 2026 11:23:22 +0000",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12\nComments URL: https://news.ycombinator.com/item?id=51041924\nPoints: 91\n# Comments: 7",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "published": "Thu, 24 Dec 2026 19:48:05 +0000",
       "keywords": [
-        "Meta",
+        "Security",
+        "AR"
+      ],
+      "category": "Security",
+      "crawled_at": "2026-12-24T22:18:13.527113"
+    },
+    {
+      "source": "arstechnica",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "published": "Thu, 24 Dec 2026 18:44:38 +0000",
+      "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-24T12:55:24.798500"
+      "crawled_at": "2026-12-24T22:18:13.737348"
+    },
+    {
+      "source": "arstechnica",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "published": "Thu, 24 Dec 2026 15:00:23 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-24T22:18:13.737387"
+    },
+    {
+      "source": "arstechnica",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "published": "Thu, 24 Dec 2026 13:00:41 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Hardware",
+      "crawled_at": "2026-12-24T22:18:13.737417"
     },
     {
       "source": "arstechnica",
@@ -217,11 +257,11 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.881785"
+      "crawled_at": "2026-12-24T22:18:13.737440"
     },
     {
       "source": "arstechnica",
-      "title": "In Memoriam: Clint Eastwood",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
       "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
       "published": "Wed, 23 Dec 2026 23:10:59 +0000",
@@ -229,47 +269,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-24T12:55:24.881820"
-    },
-    {
-      "source": "arstechnica",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "published": "Wed, 23 Dec 2026 21:00:50 +0000",
-      "keywords": [
-        "AI",
-        "REST",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.881845"
-    },
-    {
-      "source": "arstechnica",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "published": "Wed, 23 Dec 2026 19:00:10 +0000",
-      "keywords": [
-        "AI",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.881869"
-    },
-    {
-      "source": "arstechnica",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "published": "Wed, 23 Dec 2026 18:30:32 +0000",
-      "keywords": [
-        "AI",
-        "Go"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.881889"
+      "crawled_at": "2026-12-24T22:18:13.737468"
     },
     {
       "source": "wired",
@@ -284,7 +284,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.999261"
+      "crawled_at": "2026-12-24T22:18:13.834006"
     },
     {
       "source": "wired",
@@ -296,7 +296,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-24T12:55:24.999317"
+      "crawled_at": "2026-12-24T22:18:13.834059"
     },
     {
       "source": "wired",
@@ -309,7 +309,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.999342"
+      "crawled_at": "2026-12-24T22:18:13.834087"
     },
     {
       "source": "wired",
@@ -322,7 +322,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-24T12:55:24.999374"
+      "crawled_at": "2026-12-24T22:18:13.834121"
     },
     {
       "source": "wired",
@@ -334,7 +334,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-24T12:55:24.999405"
+      "crawled_at": "2026-12-24T22:18:13.834153"
     }
   ]
 }
