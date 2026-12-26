@@ -1,7 +1,30 @@
 {
-  "last_updated": "2026-12-25T22:16:26.625042",
+  "last_updated": "2026-12-26T03:44:13.832953",
   "news_count": 25,
   "news": [
+    {
+      "source": "techcrunch",
+      "title": "A look back at the European unicorns of 2026",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "published": "Fri, 25 Dec 2026 23:45:00 +0000",
+      "keywords": [],
+      "category": "Tech News",
+      "crawled_at": "2026-12-26T03:44:13.296783"
+    },
+    {
+      "source": "techcrunch",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-26T03:44:13.296832"
+    },
     {
       "source": "techcrunch",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -15,7 +38,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.011987"
+      "crawled_at": "2026-12-26T03:44:13.296868"
     },
     {
       "source": "techcrunch",
@@ -28,7 +51,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.012016"
+      "crawled_at": "2026-12-26T03:44:13.296892"
     },
     {
       "source": "techcrunch",
@@ -41,36 +64,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.012037"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "published": "Thu, 24 Dec 2026 15:40:17 +0000",
-      "keywords": [
-        "AWS",
-        "AR"
-      ],
-      "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-25T22:16:26.012062"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "keywords": [
-        "AI",
-        "ChatGPT",
-        "GPT",
-        "Claude",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.012082"
+      "crawled_at": "2026-12-26T03:44:13.296917"
     },
     {
       "source": "theverge",
@@ -85,7 +79,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.130527"
+      "crawled_at": "2026-12-26T03:44:13.431740"
     },
     {
       "source": "theverge",
@@ -98,7 +92,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.130574"
+      "crawled_at": "2026-12-26T03:44:13.431802"
     },
     {
       "source": "theverge",
@@ -110,7 +104,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.130618"
+      "crawled_at": "2026-12-26T03:44:13.431860"
     },
     {
       "source": "theverge",
@@ -125,7 +119,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.130659"
+      "crawled_at": "2026-12-26T03:44:13.431899"
     },
     {
       "source": "theverge",
@@ -138,74 +132,70 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.130702"
+      "crawled_at": "2026-12-26T03:44:13.431957"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can co",
-      "link": "https://github.com/ryanseys/zr",
-      "published": "Fri, 25 Dec 2026 21:17:37 +0000",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 63\n# Comments: 67",
+      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "published": "Sat, 26 Dec 2026 01:55:21 +0000",
       "keywords": [
         "AI",
+        "Claude",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.473860"
+      "crawled_at": "2026-12-26T03:44:13.601987"
     },
     {
       "source": "hackernews",
-      "title": "/visualize (open-source skill to visualize anything)",
-      "summary": "Article URL: https://aaryan1524.github.io/Visualize/\nComments URL: https://news.ycombinator.com/item?id=51053961\nPoints: 31\n# Comments: 5",
-      "link": "https://aaryan1524.github.io/Visualize/",
-      "published": "Fri, 25 Dec 2026 21:11:10 +0000",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\nComments URL: https://news.ycombinator.com/item?id=51056331\nPoints: 6\n# Comments: 0",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "published": "Sat, 26 Dec 2026 01:53:14 +0000",
       "keywords": [
-        "Git",
-        "GitHub",
+        "Meta",
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.473899"
+      "crawled_at": "2026-12-26T03:44:13.602051"
     },
     {
       "source": "hackernews",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "summary": "Article URL: https://heartofthelake.art/\nComments URL: https://news.ycombinator.com/item?id=51053701\nPoints: 11\n# Comments: 7",
-      "link": "https://heartofthelake.art/",
-      "published": "Fri, 25 Dec 2026 20:44:57 +0000",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\nComments URL: https://news.ycombinator.com/item?id=51055742\nPoints: 13\n# Comments: 6",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "published": "Sat, 26 Dec 2026 00:39:14 +0000",
       "keywords": [
         "AR"
       ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.473926"
+      "category": "Hardware",
+      "crawled_at": "2026-12-26T03:44:13.602092"
     },
     {
       "source": "hackernews",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "summary": "Article URL: https://github.com/daedlock/hyperbox\nComments URL: https://news.ycombinator.com/item?id=51053511\nPoints: 34\n# Comments: 5",
-      "link": "https://github.com/daedlock/hyperbox",
-      "published": "Fri, 25 Dec 2026 20:26:59 +0000",
-      "keywords": [
-        "AI",
-        "Windows",
-        "Linux",
-        "Git",
-        "GitHub"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.473946"
-    },
-    {
-      "source": "hackernews",
-      "title": "I Built a Ruby Compiler",
-      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\nComments URL: https://news.ycombinator.com/item?id=51053272\nPoints: 50\n# Comments: 38",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "published": "Fri, 25 Dec 2026 20:05:39 +0000",
+      "title": "Dolphin Progress Release 2612",
+      "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\nComments URL: https://news.ycombinator.com/item?id=51055724\nPoints: 70\n# Comments: 14",
+      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "published": "Sat, 26 Dec 2026 00:37:41 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.473971"
+      "crawled_at": "2026-12-26T03:44:13.602132"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bash is the only tool a coding agent needs",
+      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 81\n# Comments: 74",
+      "link": "https://ytimesy.com/blog/bash-only",
+      "published": "Sat, 26 Dec 2026 00:25:10 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-26T03:44:13.602165"
     },
     {
       "source": "arstechnica",
@@ -218,7 +208,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.578162"
+      "crawled_at": "2026-12-26T03:44:13.727676"
     },
     {
       "source": "arstechnica",
@@ -230,7 +220,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.578199"
+      "crawled_at": "2026-12-26T03:44:13.727728"
     },
     {
       "source": "arstechnica",
@@ -242,7 +232,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.578224"
+      "crawled_at": "2026-12-26T03:44:13.727764"
     },
     {
       "source": "arstechnica",
@@ -254,7 +244,7 @@
         "AR"
       ],
       "category": "Hardware",
-      "crawled_at": "2026-12-25T22:16:26.578247"
+      "crawled_at": "2026-12-26T03:44:13.727796"
     },
     {
       "source": "arstechnica",
@@ -266,7 +256,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-25T22:16:26.578264"
+      "crawled_at": "2026-12-26T03:44:13.727817"
     },
     {
       "source": "wired",
@@ -279,7 +269,7 @@
         "Apple"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-25T22:16:26.624857"
+      "crawled_at": "2026-12-26T03:44:13.832679"
     },
     {
       "source": "wired",
@@ -291,7 +281,19 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.624891"
+      "crawled_at": "2026-12-26T03:44:13.832732"
+    },
+    {
+      "source": "wired",
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "published": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-26T03:44:13.832776"
     },
     {
       "source": "wired",
@@ -305,19 +307,7 @@
         "Android"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-25T22:16:26.624915"
-    },
-    {
-      "source": "wired",
-      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-      "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-      "published": "Fri, 25 Dec 2026 11:00:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.624945"
+      "crawled_at": "2026-12-26T03:44:13.832807"
     },
     {
       "source": "wired",
@@ -327,7 +317,7 @@
       "published": "Fri, 25 Dec 2026 10:30:00 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-25T22:16:26.624973"
+      "crawled_at": "2026-12-26T03:44:13.832847"
     }
   ]
 }
