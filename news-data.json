@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T03:44:13.832953",
+  "last_updated": "2026-12-26T12:04:14.038672",
   "news_count": 25,
   "news": [
     {
@@ -10,7 +10,7 @@
       "published": "Fri, 25 Dec 2026 23:45:00 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.296783"
+      "crawled_at": "2026-12-26T12:04:09.018274"
     },
     {
       "source": "techcrunch",
@@ -23,7 +23,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.296832"
+      "crawled_at": "2026-12-26T12:04:09.018317"
     },
     {
       "source": "techcrunch",
@@ -38,7 +38,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.296868"
+      "crawled_at": "2026-12-26T12:04:09.018351"
     },
     {
       "source": "techcrunch",
@@ -51,7 +51,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.296892"
+      "crawled_at": "2026-12-26T12:04:09.018378"
     },
     {
       "source": "techcrunch",
@@ -64,7 +64,20 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.296917"
+      "crawled_at": "2026-12-26T12:04:09.018402"
+    },
+    {
+      "source": "theverge",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027",
+      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "published": "2026-12-26T07:00:00-05:00",
+      "keywords": [
+        "Tesla",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-26T12:04:09.150469"
     },
     {
       "source": "theverge",
@@ -79,7 +92,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.431740"
+      "crawled_at": "2026-12-26T12:04:09.150520"
     },
     {
       "source": "theverge",
@@ -92,7 +105,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.431802"
+      "crawled_at": "2026-12-26T12:04:09.150563"
     },
     {
       "source": "theverge",
@@ -104,7 +117,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.431860"
+      "crawled_at": "2026-12-26T12:04:09.150615"
     },
     {
       "source": "theverge",
@@ -119,83 +132,70 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.431899"
-    },
-    {
-      "source": "theverge",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-tim",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "published": "2026-12-24T10:30:00-05:00",
-      "keywords": [
-        "Amazon",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.431957"
+      "crawled_at": "2026-12-26T12:04:09.150651"
     },
     {
       "source": "hackernews",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "summary": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 63\n# Comments: 67",
-      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "published": "Sat, 26 Dec 2026 01:55:21 +0000",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\nComments URL: https://news.ycombinator.com/item?id=51059804\nPoints: 20\n# Comments: 2",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "published": "Sat, 26 Dec 2026 11:10:31 +0000",
       "keywords": [
-        "AI",
-        "Claude",
+        "Security",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.601987"
+      "category": "Security",
+      "crawled_at": "2026-12-26T12:04:13.792992"
     },
     {
       "source": "hackernews",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\nComments URL: https://news.ycombinator.com/item?id=51056331\nPoints: 6\n# Comments: 0",
-      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "published": "Sat, 26 Dec 2026 01:53:14 +0000",
-      "keywords": [
-        "Meta",
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.602051"
-    },
-    {
-      "source": "hackernews",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\nComments URL: https://news.ycombinator.com/item?id=51055742\nPoints: 13\n# Comments: 6",
-      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "published": "Sat, 26 Dec 2026 00:39:14 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Hardware",
-      "crawled_at": "2026-12-26T03:44:13.602092"
-    },
-    {
-      "source": "hackernews",
-      "title": "Dolphin Progress Release 2612",
-      "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\nComments URL: https://news.ycombinator.com/item?id=51055724\nPoints: 70\n# Comments: 14",
-      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "published": "Sat, 26 Dec 2026 00:37:41 +0000",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!Would anyone recommend another solution?\n\nComments URL: https://news.ycombinator.com/item?id=51059526\nPoints: 25\n# Comments: 4",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "published": "Sat, 26 Dec 2026 10:26:18 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.602132"
+      "crawled_at": "2026-12-26T12:04:13.793048"
     },
     {
       "source": "hackernews",
-      "title": "Bash is the only tool a coding agent needs",
-      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 81\n# Comments: 74",
-      "link": "https://ytimesy.com/blog/bash-only",
-      "published": "Sat, 26 Dec 2026 00:25:10 +0000",
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0\nComments URL: https://news.ycombinator.com/item?id=51058253\nPoints: 32\n# Comments: 0",
+      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "published": "Sat, 26 Dec 2026 07:02:46 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.602165"
+      "crawled_at": "2026-12-26T12:04:13.793083"
+    },
+    {
+      "source": "hackernews",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00\nComments URL: https://news.ycombinator.com/item?id=51058181\nPoints: 78\n# Comments: 39",
+      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "published": "Sat, 26 Dec 2026 06:49:32 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-26T12:04:13.793116"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bookworm is a 3D PDF reader",
+      "summary": "Article URL: https://github.com/resarytrew/bookworm\nComments URL: https://news.ycombinator.com/item?id=51058093\nPoints: 36\n# Comments: 8",
+      "link": "https://github.com/resarytrew/bookworm",
+      "published": "Sat, 26 Dec 2026 06:32:15 +0000",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-26T12:04:13.793146"
     },
     {
       "source": "arstechnica",
@@ -208,7 +208,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.727676"
+      "crawled_at": "2026-12-26T12:04:13.924651"
     },
     {
       "source": "arstechnica",
@@ -220,7 +220,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.727728"
+      "crawled_at": "2026-12-26T12:04:13.924693"
     },
     {
       "source": "arstechnica",
@@ -232,7 +232,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.727764"
+      "crawled_at": "2026-12-26T12:04:13.924738"
     },
     {
       "source": "arstechnica",
@@ -244,7 +244,7 @@
         "AR"
       ],
       "category": "Hardware",
-      "crawled_at": "2026-12-26T03:44:13.727796"
+      "crawled_at": "2026-12-26T12:04:13.924767"
     },
     {
       "source": "arstechnica",
@@ -256,68 +256,70 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T03:44:13.727817"
+      "crawled_at": "2026-12-26T12:04:13.924788"
     },
     {
       "source": "wired",
-      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
-      "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-      "published": "Fri, 25 Dec 2026 12:00:00 +0000",
-      "keywords": [
-        "Go",
-        "Apple"
-      ],
-      "category": "Mobile",
-      "crawled_at": "2026-12-26T03:44:13.832679"
-    },
-    {
-      "source": "wired",
-      "title": "Element Roku TV Smart Projector Review: Simply Budget",
-      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
-      "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-      "published": "Fri, 25 Dec 2026 11:15:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.832732"
-    },
-    {
-      "source": "wired",
-      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-      "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-      "published": "Fri, 25 Dec 2026 11:00:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.832776"
-    },
-    {
-      "source": "wired",
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-      "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "published": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+      "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+      "published": "Sat, 26 Dec 2026 12:00:00 +0000",
       "keywords": [
         "Apple",
-        "iPhone",
-        "Android"
+        "iPhone"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-26T03:44:13.832807"
+      "crawled_at": "2026-12-26T12:04:14.038452"
     },
     {
       "source": "wired",
-      "title": "Everything to Look for When Buying a New Laptop Right Now",
-      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
-      "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-      "published": "Fri, 25 Dec 2026 10:30:00 +0000",
-      "keywords": [],
+      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+      "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+      "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+      "published": "Sat, 26 Dec 2026 11:31:00 +0000",
+      "keywords": [
+        "Go",
+        "AR"
+      ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T03:44:13.832847"
+      "crawled_at": "2026-12-26T12:04:14.038490"
+    },
+    {
+      "source": "wired",
+      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+      "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+      "published": "Sat, 26 Dec 2026 11:00:00 +0000",
+      "keywords": [
+        "AI"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-26T12:04:14.038520"
+    },
+    {
+      "source": "wired",
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+      "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "published": "Sat, 26 Dec 2026 11:00:00 +0000",
+      "keywords": [
+        "Meta",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-26T12:04:14.038555"
+    },
+    {
+      "source": "wired",
+      "title": "Prediction Markets Are Ruining Reality TV",
+      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+      "link": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+      "published": "Sat, 26 Dec 2026 11:00:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-26T12:04:14.038595"
     }
   ]
 }
