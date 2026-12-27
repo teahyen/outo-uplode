@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-26T21:11:39.319937",
+  "last_updated": "2026-12-27T03:17:21.631359",
   "news_count": 25,
   "news": [
+    {
+      "source": "techcrunch",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "keywords": [
+        "AI",
+        "Crypto",
+        "Hack",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-27T03:17:21.165184"
+    },
     {
       "source": "techcrunch",
       "title": "It’s a tough time for influencers",
@@ -12,7 +27,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:37.549407"
+      "crawled_at": "2026-12-27T03:17:21.165229"
     },
     {
       "source": "techcrunch",
@@ -24,7 +39,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:37.549439"
+      "crawled_at": "2026-12-27T03:17:21.165258"
     },
     {
       "source": "techcrunch",
@@ -38,7 +53,7 @@
         "AR"
       ],
       "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-26T21:11:37.549476"
+      "crawled_at": "2026-12-27T03:17:21.165302"
     },
     {
       "source": "techcrunch",
@@ -53,17 +68,7 @@
         "AR"
       ],
       "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-26T21:11:37.549506"
-    },
-    {
-      "source": "techcrunch",
-      "title": "A look back at the European unicorns of 2026",
-      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "published": "Fri, 25 Dec 2026 23:45:00 +0000",
-      "keywords": [],
-      "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:37.549533"
+      "crawled_at": "2026-12-27T03:17:21.165338"
     },
     {
       "source": "theverge",
@@ -77,7 +82,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:37.674633"
+      "crawled_at": "2026-12-27T03:17:21.298819"
     },
     {
       "source": "theverge",
@@ -90,7 +95,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:37.674701"
+      "crawled_at": "2026-12-27T03:17:21.298888"
     },
     {
       "source": "theverge",
@@ -105,7 +110,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:37.674735"
+      "crawled_at": "2026-12-27T03:17:21.298930"
     },
     {
       "source": "theverge",
@@ -118,7 +123,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:37.674779"
+      "crawled_at": "2026-12-27T03:17:21.298970"
     },
     {
       "source": "theverge",
@@ -130,73 +135,70 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:37.674821"
+      "crawled_at": "2026-12-27T03:17:21.299020"
     },
     {
       "source": "hackernews",
-      "title": "UK Pirate Radio – the archive of British pirate radio stations",
-      "summary": "Article URL: https://ukpirateradio.co.uk/\nComments URL: https://news.ycombinator.com/item?id=51066416\nPoints: 8\n# Comments: 0",
-      "link": "https://ukpirateradio.co.uk/",
-      "published": "Sat, 26 Dec 2026 20:44:20 +0000",
+      "title": "Ask HN: How Would AI Smell?",
+      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?\n\nComments URL: https://news.ycombinator.com/item?id=51069669\nPoints: 5\n# Comments: 5",
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "published": "Sun, 27 Dec 2026 02:48:26 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-27T03:17:21.374586"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "summary": "Article URL: https://github.com/zhengnanli/round-gauge\nComments URL: https://news.ycombinator.com/item?id=51069573\nPoints: 4\n# Comments: 0",
+      "link": "https://github.com/zhengnanli/round-gauge",
+      "published": "Sun, 27 Dec 2026 02:35:48 +0000",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-27T03:17:21.374625"
+    },
+    {
+      "source": "hackernews",
+      "title": "Is by humans, for humans and about humans – statement of purpose",
+      "summary": "Article URL: https://sic.pm/about/purpose/\nComments URL: https://news.ycombinator.com/item?id=51069310\nPoints: 18\n# Comments: 1",
+      "link": "https://sic.pm/about/purpose/",
+      "published": "Sun, 27 Dec 2026 01:59:18 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:39.075516"
+      "crawled_at": "2026-12-27T03:17:21.374667"
     },
     {
       "source": "hackernews",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 94\n# Comments: 25",
-      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "published": "Sat, 26 Dec 2026 17:35:31 +0000",
-      "keywords": [
-        "AI",
-        "Security",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:39.075554"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...What is the solution for the solo hacker out there?\n\nComments URL: https://news.ycombinator.com/item?id=51063812\nPoints: 103\n# Comments: 102",
-      "link": "https://news.ycombinator.com/item?id=51063812",
-      "published": "Sat, 26 Dec 2026 17:23:59 +0000",
-      "keywords": [
-        "AI",
-        "Hack",
-        "AR"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:39.075581"
-    },
-    {
-      "source": "hackernews",
-      "title": "My blog does not have DNSSEC any more",
-      "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html\nComments URL: https://news.ycombinator.com/item?id=51063338\nPoints: 45\n# Comments: 19",
-      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "published": "Sat, 26 Dec 2026 16:48:44 +0000",
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/\nComments URL: https://news.ycombinator.com/item?id=51068653\nPoints: 51\n# Comments: 16",
+      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "published": "Sun, 27 Dec 2026 00:26:40 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:39.075606"
+      "crawled_at": "2026-12-27T03:17:21.374708"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on.The past 6 months has been full of “programming is dead”, “don’t read code”, “just pr",
-      "link": "https://news.ycombinator.com/item?id=51063238",
-      "published": "Sat, 26 Dec 2026 16:42:17 +0000",
+      "title": "The Art of the Holzhausen",
+      "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\nComments URL: https://news.ycombinator.com/item?id=51068052\nPoints: 37\n# Comments: 7",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "published": "Sat, 26 Dec 2026 23:19:56 +0000",
       "keywords": [
-        "AI",
-        "Go",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:39.075726"
+      "category": "Tech News",
+      "crawled_at": "2026-12-27T03:17:21.374742"
     },
     {
       "source": "arstechnica",
@@ -209,7 +211,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:39.162218"
+      "crawled_at": "2026-12-27T03:17:21.530319"
     },
     {
       "source": "arstechnica",
@@ -221,7 +223,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:39.162261"
+      "crawled_at": "2026-12-27T03:17:21.530363"
     },
     {
       "source": "arstechnica",
@@ -233,7 +235,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:39.162288"
+      "crawled_at": "2026-12-27T03:17:21.530395"
     },
     {
       "source": "arstechnica",
@@ -245,7 +247,7 @@
         "AR"
       ],
       "category": "Hardware",
-      "crawled_at": "2026-12-26T21:11:39.162310"
+      "crawled_at": "2026-12-27T03:17:21.530422"
     },
     {
       "source": "arstechnica",
@@ -257,7 +259,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:39.162326"
+      "crawled_at": "2026-12-27T03:17:21.530442"
     },
     {
       "source": "wired",
@@ -270,7 +272,7 @@
         "iPhone"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-26T21:11:39.319610"
+      "crawled_at": "2026-12-27T03:17:21.631103"
     },
     {
       "source": "wired",
@@ -283,7 +285,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:39.319647"
+      "crawled_at": "2026-12-27T03:17:21.631158"
     },
     {
       "source": "wired",
@@ -295,7 +297,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-26T21:11:39.319673"
+      "crawled_at": "2026-12-27T03:17:21.631191"
     },
     {
       "source": "wired",
@@ -308,7 +310,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:39.319705"
+      "crawled_at": "2026-12-27T03:17:21.631227"
     },
     {
       "source": "wired",
@@ -320,7 +322,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-26T21:11:39.319739"
+      "crawled_at": "2026-12-27T03:17:21.631266"
     }
   ]
 }
