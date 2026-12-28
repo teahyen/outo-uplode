@@ -1,7 +1,32 @@
 {
-  "last_updated": "2026-12-27T21:39:46.278757",
+  "last_updated": "2026-12-28T03:48:20.436379",
   "news_count": 25,
   "news": [
+    {
+      "source": "techcrunch",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "Sun, 27 Dec 2026 22:15:00 +0000",
+      "keywords": [
+        "AI",
+        "AR"
+      ],
+      "category": "AI/ML",
+      "crawled_at": "2026-12-28T03:48:18.533561"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "published": "Sun, 27 Dec 2026 22:00:00 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Mobile",
+      "crawled_at": "2026-12-28T03:48:18.533603"
+    },
     {
       "source": "techcrunch",
       "title": "Elizabeth Holmes has a new legal team",
@@ -10,7 +35,7 @@
       "published": "Sun, 27 Dec 2026 20:46:37 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:44.421644"
+      "crawled_at": "2026-12-28T03:48:18.533628"
     },
     {
       "source": "techcrunch",
@@ -26,7 +51,7 @@
         "Google"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:44.421689"
+      "crawled_at": "2026-12-28T03:48:18.533648"
     },
     {
       "source": "techcrunch",
@@ -38,33 +63,7 @@
         "AR"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-27T21:39:44.421736"
-    },
-    {
-      "source": "techcrunch",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "published": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "keywords": [
-        "AI"
-      ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:44.421777"
-    },
-    {
-      "source": "techcrunch",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "published": "Sun, 27 Dec 2026 16:00:00 +0000",
-      "keywords": [
-        "AWS",
-        "Startup",
-        "AR"
-      ],
-      "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-27T21:39:44.421825"
+      "crawled_at": "2026-12-28T03:48:18.533672"
     },
     {
       "source": "theverge",
@@ -76,7 +75,7 @@
         "AR"
       ],
       "category": "Hardware",
-      "crawled_at": "2026-12-27T21:39:44.527673"
+      "crawled_at": "2026-12-28T03:48:18.680031"
     },
     {
       "source": "theverge",
@@ -88,7 +87,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:44.527726"
+      "crawled_at": "2026-12-28T03:48:18.680094"
     },
     {
       "source": "theverge",
@@ -102,7 +101,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:44.527760"
+      "crawled_at": "2026-12-28T03:48:18.680124"
     },
     {
       "source": "theverge",
@@ -115,7 +114,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:44.527802"
+      "crawled_at": "2026-12-28T03:48:18.680163"
     },
     {
       "source": "theverge",
@@ -130,69 +129,72 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:44.527832"
+      "crawled_at": "2026-12-28T03:48:18.680191"
     },
     {
       "source": "hackernews",
-      "title": "The smallest MNIST classifier (95% in 154 bytes, weights included)",
-      "summary": "Article URL: https://twitter.com/MilesCranmer/status/2137236204248764563\nComments URL: https://news.ycombinator.com/item?id=51077889\nPoints: 15\n# Comments: 2",
-      "link": "https://twitter.com/MilesCranmer/status/2137236204248764563",
-      "published": "Sun, 27 Dec 2026 20:32:02 +0000",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657\nComments URL: https://news.ycombinator.com/item?id=51080837\nPoints: 150\n# Comments: 40",
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "published": "Mon, 28 Dec 2026 02:32:15 +0000",
       "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:45.974120"
-    },
-    {
-      "source": "hackernews",
-      "title": "The anime girl blocking bots from websites",
-      "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites\nComments URL: https://news.ycombinator.com/item?id=51077295\nPoints: 52\n# Comments: 62",
-      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-      "published": "Sun, 27 Dec 2026 19:34:00 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:45.974156"
-    },
-    {
-      "source": "hackernews",
-      "title": "AI debt insurance cost surges to record level",
-      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\nComments URL: https://news.ycombinator.com/item?id=51077249\nPoints: 75\n# Comments: 23",
-      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "published": "Sun, 27 Dec 2026 19:28:49 +0000",
-      "keywords": [
-        "AI",
+        "Anthropic",
+        "Claude",
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:45.974178"
+      "crawled_at": "2026-12-28T03:48:20.151819"
     },
     {
       "source": "hackernews",
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "summary": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/\nComments URL: https://news.ycombinator.com/item?id=51076992\nPoints: 9\n# Comments: 1",
-      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "published": "Sun, 27 Dec 2026 19:02:55 +0000",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "summary": "Article URL: https://arxiv.org/abs/2612.32252\nComments URL: https://news.ycombinator.com/item?id=51080492\nPoints: 12\n# Comments: 3",
+      "link": "https://arxiv.org/abs/2612.32252",
+      "published": "Mon, 28 Dec 2026 01:49:16 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:45.974206"
+      "crawled_at": "2026-12-28T03:48:20.151852"
     },
     {
       "source": "hackernews",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm\nComments URL: https://news.ycombinator.com/item?id=51076855\nPoints: 128\n# Comments: 46",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "published": "Sun, 27 Dec 2026 18:46:34 +0000",
+      "title": "Why people don't use RSS readers",
+      "summary": "Article URL: https://dynomight.net/feed-readers/\nComments URL: https://news.ycombinator.com/item?id=51080118\nPoints: 23\n# Comments: 13",
+      "link": "https://dynomight.net/feed-readers/",
+      "published": "Mon, 28 Dec 2026 01:08:01 +0000",
       "keywords": [
-        "AI",
         "AR"
       ],
-      "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:45.974228"
+      "category": "Tech News",
+      "crawled_at": "2026-12-28T03:48:20.151875"
+    },
+    {
+      "source": "hackernews",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/\nComments URL: https://news.ycombinator.com/item?id=51080048\nPoints: 197\n# Comments: 80",
+      "link": "https://axxzywastaken.github.io/aurora-feed/",
+      "published": "Mon, 28 Dec 2026 00:56:44 +0000",
+      "keywords": [
+        "Linux",
+        "Git",
+        "GitHub",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-28T03:48:20.151901"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "summary": "Article URL: https://status.ansible.community\nComments URL: https://news.ycombinator.com/item?id=51079983\nPoints: 79\n# Comments: 20",
+      "link": "https://status.ansible.community",
+      "published": "Mon, 28 Dec 2026 00:46:43 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-28T03:48:20.151924"
     },
     {
       "source": "arstechnica",
@@ -205,7 +207,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:46.151299"
+      "crawled_at": "2026-12-28T03:48:20.307762"
     },
     {
       "source": "arstechnica",
@@ -217,7 +219,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:46.151334"
+      "crawled_at": "2026-12-28T03:48:20.307799"
     },
     {
       "source": "arstechnica",
@@ -229,7 +231,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:46.151359"
+      "crawled_at": "2026-12-28T03:48:20.307822"
     },
     {
       "source": "arstechnica",
@@ -241,7 +243,7 @@
         "AR"
       ],
       "category": "Hardware",
-      "crawled_at": "2026-12-27T21:39:46.151381"
+      "crawled_at": "2026-12-28T03:48:20.307842"
     },
     {
       "source": "arstechnica",
@@ -253,7 +255,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:46.151398"
+      "crawled_at": "2026-12-28T03:48:20.307857"
     },
     {
       "source": "wired",
@@ -266,7 +268,7 @@
         "Go"
       ],
       "category": "Programming",
-      "crawled_at": "2026-12-27T21:39:46.278524"
+      "crawled_at": "2026-12-28T03:48:20.436172"
     },
     {
       "source": "wired",
@@ -279,7 +281,7 @@
         "AR"
       ],
       "category": "Cloud/DevOps",
-      "crawled_at": "2026-12-27T21:39:46.278553"
+      "crawled_at": "2026-12-28T03:48:20.436202"
     },
     {
       "source": "wired",
@@ -292,7 +294,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:46.278599"
+      "crawled_at": "2026-12-28T03:48:20.436231"
     },
     {
       "source": "wired",
@@ -304,7 +306,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-27T21:39:46.278634"
+      "crawled_at": "2026-12-28T03:48:20.436264"
     },
     {
       "source": "wired",
@@ -317,7 +319,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-27T21:39:46.278654"
+      "crawled_at": "2026-12-28T03:48:20.436280"
     }
   ]
 }
