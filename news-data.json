@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:25:43.031250",
+  "last_updated": "2026-12-31T04:13:25.170749",
   "news_count": 25,
   "news": [
     {
@@ -12,7 +12,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:42.405159"
+      "crawled_at": "2026-12-31T04:13:13.277097"
     },
     {
       "source": "techcrunch",
@@ -26,7 +26,7 @@
         "AR"
       ],
       "category": "Security",
-      "crawled_at": "2026-12-30T23:25:42.405197"
+      "crawled_at": "2026-12-31T04:13:13.277138"
     },
     {
       "source": "techcrunch",
@@ -39,7 +39,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:42.405221"
+      "crawled_at": "2026-12-31T04:13:13.277168"
     },
     {
       "source": "techcrunch",
@@ -51,7 +51,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:42.405248"
+      "crawled_at": "2026-12-31T04:13:13.277206"
     },
     {
       "source": "techcrunch",
@@ -65,7 +65,7 @@
         "Google"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:42.405265"
+      "crawled_at": "2026-12-31T04:13:13.277228"
     },
     {
       "source": "theverge",
@@ -78,7 +78,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:42.552655"
+      "crawled_at": "2026-12-31T04:13:13.344173"
     },
     {
       "source": "theverge",
@@ -92,7 +92,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:42.552699"
+      "crawled_at": "2026-12-31T04:13:13.344221"
     },
     {
       "source": "theverge",
@@ -107,7 +107,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:42.552730"
+      "crawled_at": "2026-12-31T04:13:13.344258"
     },
     {
       "source": "theverge",
@@ -123,7 +123,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:42.552763"
+      "crawled_at": "2026-12-31T04:13:13.344298"
     },
     {
       "source": "theverge",
@@ -136,24 +136,49 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:42.552792"
+      "crawled_at": "2026-12-31T04:13:13.344333"
     },
     {
       "source": "hackernews",
-      "title": "How to Install Anubis on SteamOS",
-      "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/\nComments URL: https://news.ycombinator.com/item?id=51125868\nPoints: 7\n# Comments: 0",
+      "title": "Computer, Please",
+      "summary": "Article URL: https://computerplease.dev/\nComments URL: https://news.ycombinator.com/item?id=51127216\nPoints: 57\n# Comments: 29",
+      "link": "https://computerplease.dev/",
+      "published": "Thu, 31 Dec 2026 01:19:32 +0000",
+      "keywords": [
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-31T04:13:24.946643"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 197\n# Comments: 48",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "published": "Thu, 31 Dec 2026 01:14:32 +0000",
+      "keywords": [
+        "Anthropic",
+        "AR"
+      ],
+      "category": "Tech News",
+      "crawled_at": "2026-12-31T04:13:24.946692"
+    },
+    {
+      "source": "hackernews",
+      "title": "How to install Anubis on SteamOS",
+      "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/\nComments URL: https://news.ycombinator.com/item?id=51125868\nPoints: 73\n# Comments: 30",
       "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
       "published": "Wed, 30 Dec 2026 23:00:52 +0000",
       "keywords": [
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:42.800063"
+      "crawled_at": "2026-12-31T04:13:24.946726"
     },
     {
       "source": "hackernews",
       "title": "NIST – Cryptographic Algorithm Transitions",
-      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions\nComments URL: https://news.ycombinator.com/item?id=51125724\nPoints: 58\n# Comments: 4",
+      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions\nComments URL: https://news.ycombinator.com/item?id=51125724\nPoints: 400\n# Comments: 235",
       "link": "https://csrc.nist.gov/projects/crypto-transitions",
       "published": "Wed, 30 Dec 2026 22:47:32 +0000",
       "keywords": [
@@ -162,12 +187,12 @@
         "AR"
       ],
       "category": "Blockchain",
-      "crawled_at": "2026-12-30T23:25:42.800103"
+      "crawled_at": "2026-12-31T04:13:24.946766"
     },
     {
       "source": "hackernews",
       "title": "Running Windows NT on a PlayStation 2",
-      "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/\nComments URL: https://news.ycombinator.com/item?id=51125610\nPoints: 5\n# Comments: 0",
+      "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/\nComments URL: https://news.ycombinator.com/item?id=51125610\nPoints: 58\n# Comments: 37",
       "link": "https://rgsilva.com/blog/ps2-nt/",
       "published": "Wed, 30 Dec 2026 22:37:27 +0000",
       "keywords": [
@@ -175,33 +200,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:42.800130"
-    },
-    {
-      "source": "hackernews",
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "summary": "Article URL: https://arxiv.org/abs/2612.40127\nComments URL: https://news.ycombinator.com/item?id=51125566\nPoints: 13\n# Comments: 1",
-      "link": "https://arxiv.org/abs/2612.40127",
-      "published": "Wed, 30 Dec 2026 22:34:47 +0000",
-      "keywords": [
-        "AR"
-      ],
-      "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:42.800158"
-    },
-    {
-      "source": "hackernews",
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/\nComments URL: https://news.ycombinator.com/item?id=51125217\nPoints: 80\n# Comments: 18",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "published": "Wed, 30 Dec 2026 22:10:02 +0000",
-      "keywords": [
-        "Go",
-        "Crypto",
-        "AR"
-      ],
-      "category": "Blockchain",
-      "crawled_at": "2026-12-30T23:25:42.800191"
+      "crawled_at": "2026-12-31T04:13:24.946796"
     },
     {
       "source": "arstechnica",
@@ -213,7 +212,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:42.923826"
+      "crawled_at": "2026-12-31T04:13:25.057002"
     },
     {
       "source": "arstechnica",
@@ -223,7 +222,7 @@
       "published": "Wed, 30 Dec 2026 20:12:33 +0000",
       "keywords": [],
       "category": "Mobile",
-      "crawled_at": "2026-12-30T23:25:42.923859"
+      "crawled_at": "2026-12-31T04:13:25.057036"
     },
     {
       "source": "arstechnica",
@@ -236,7 +235,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:42.923882"
+      "crawled_at": "2026-12-31T04:13:25.057065"
     },
     {
       "source": "arstechnica",
@@ -249,7 +248,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:42.923900"
+      "crawled_at": "2026-12-31T04:13:25.057087"
     },
     {
       "source": "arstechnica",
@@ -261,7 +260,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:42.923945"
+      "crawled_at": "2026-12-31T04:13:25.057115"
     },
     {
       "source": "wired",
@@ -273,7 +272,7 @@
         "AI"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:43.031057"
+      "crawled_at": "2026-12-31T04:13:25.170533"
     },
     {
       "source": "wired",
@@ -286,7 +285,7 @@
         "REST"
       ],
       "category": "Mobile",
-      "crawled_at": "2026-12-30T23:25:43.031099"
+      "crawled_at": "2026-12-31T04:13:25.170580"
     },
     {
       "source": "wired",
@@ -296,7 +295,7 @@
       "published": "Wed, 30 Dec 2026 11:00:00 +0000",
       "keywords": [],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:43.031127"
+      "crawled_at": "2026-12-31T04:13:25.170614"
     },
     {
       "source": "wired",
@@ -309,7 +308,7 @@
         "AR"
       ],
       "category": "AI/ML",
-      "crawled_at": "2026-12-30T23:25:43.031148"
+      "crawled_at": "2026-12-31T04:13:25.170640"
     },
     {
       "source": "wired",
@@ -321,7 +320,7 @@
         "AR"
       ],
       "category": "Tech News",
-      "crawled_at": "2026-12-30T23:25:43.031175"
+      "crawled_at": "2026-12-31T04:13:25.170672"
     }
   ]
 }
